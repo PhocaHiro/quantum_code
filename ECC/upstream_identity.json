@@ -1,0 +1,28 @@
+{
+  "checked_date_jst": "2026-10-24",
+  "repository": "quantumlib/Qualtran",
+  "source_path": "qualtran/bloqs/cryptography/ecc/ec_add.py",
+  "source_url": "https://github.com/quantumlib/Qualtran/blob/main/qualtran/bloqs/cryptography/ecc/ec_add.py",
+  "source_git_blob_sha": "d9c96141ede459cacd4c2f070abd631d31ee04b0",
+  "comparison": {
+    "repository_full_name": "quantumlib/Qualtran",
+    "base": "638777fac4379bc62e2a1e4a52cf1a1753895d48",
+    "head": "main",
+    "status": "identical",
+    "ahead_by": 0,
+    "behind_by": 0,
+    "total_commits": 0,
+    "too_large": null,
+    "base_commit": {
+      "sha": "638777fac4379bc62e2a1e4a52cf1a1753895d48",
+      "url": "https://api.github.com/repos/quantumlib/Qualtran/commits/638777fac4379bc62e2a1e4a52cf1a1753895d48",
+      "html_url": "https://github.com/quantumlib/Qualtran/commit/638777fac4379bc62e2a1e4a52cf1a1753895d48"
+    },
+    "merge_base_commit": {
+      "sha": "638777fac4379bc62e2a1e4a52cf1a1753895d48",
+      "url": "https://api.github.com/repos/quantumlib/Qualtran/commits/638777fac4379bc62e2a1e4a52cf1a1753895d48",
+      "html_url": "https://github.com/quantumlib/Qualtran/commit/638777fac4379bc62e2a1e4a52cf1a1753895d48"
+    },
+    "files": []
+  }
+}

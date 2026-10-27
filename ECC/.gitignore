@@ -1,0 +1,49 @@
+# Local dependencies and virtual environments
+/.deps/
+/.build-deps/
+.venv/
+venv/
+
+# Python caches, build products, and compiled native extensions
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.dylib
+*.dll
+*.o
+*.obj
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Generated circuits and intermediate plans (keep current result JSON and report)
+*.kmb
+/semantic_results/plan.json
+
+# Outputs from previous experiments
+/kickmix_results/
+/kickmix_corrected/
+/kickmix_small/
+/kickmix_small_check/
+/kickmix_report.txt
+/ecadd_results.json
+/ecadd_summary.json
+
+# Local settings, secrets, and editor/OS files
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+._*
+*.swp
+*.swo
+*~

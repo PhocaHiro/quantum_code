@@ -1,0 +1,3 @@
+# Separate local target installation; leaves the existing Qualtran environment unchanged.
+kickmix @ git+https://github.com/quantumlib/Qualtran.git@638777fac4379bc62e2a1e4a52cf1a1753895d48#subdirectory=kickmix
+numpy==2.5.4

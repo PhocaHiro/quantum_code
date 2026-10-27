@@ -1,0 +1,233 @@
+// Hierarchical Qualtran netlist -> kickmix v2 binary stream.
+// Only expansion runs here. Simulation is performed by the official kickmix package.
+#include <pybind11/pybind11.h>
+#include <pybind11/stl.h>
+#include <algorithm>
+#include <cstdint>
+#include <fstream>
+#include <map>
+#include <random>
+#include <stdexcept>
+#include <string>
+#include <vector>
+namespace py=pybind11;
+using V=std::vector<uint32_t>;
+struct Call {size_t child; V args, outs;};
+struct Program {std::string name,kind; size_t nin,nout,slots; V data,outputs; std::vector<Call> calls;};
+struct Pool {
+    V available; uint32_t size=0;
+    uint32_t get(){if(available.empty()) return size++; auto q=available.back();available.pop_back();return q;}
+    void put(uint32_t q){available.push_back(q);}
+};
+struct Emitter {
+    std::vector<uint8_t> ops;
+    V q30,q31,q32,q20,q21,q10,bt,bc;
+    Pool qp,bp;
+    uint64_t t_count=0,replaced=0,eligible=0;
+    std::map<size_t,uint64_t> widths,ranks;
+    int k,min_controls;
+    std::mt19937_64 rng;
+    std::vector<Program> programs;
+    Emitter(int k,uint64_t seed,int m):k(k),min_controls(m),rng(seed){}
+    void emit(uint8_t op,V qs={},int bit=-1,int cond=-1){
+        ops.push_back(op);
+        switch(qs.size()){
+            case 1:q10.push_back(qs[0]);break;
+            case 2:q20.push_back(qs[0]);q21.push_back(qs[1]);break;
+            case 3:q30.push_back(qs[0]);q31.push_back(qs[1]);q32.push_back(qs[2]);break;
+        }
+        if(bit>=0)bt.push_back(bit);
+        if(cond>=0)bc.push_back(cond);
+    }
+    uint32_t alloc(){auto q=qp.get();emit(0x12,{q});return q;}
+    void release(uint32_t q){emit(0x12,{q});qp.put(q);}
+    void x(uint32_t q){emit(0x11,{q});}
+    void cx(uint32_t c,uint32_t t){emit(0x21,{c,t});}
+    void ccx(uint32_t a,uint32_t b,uint32_t t,bool fresh){emit(0x31,{a,b,t});t_count+=fresh?4:7;}
+    void and_del(uint32_t a,uint32_t b,uint32_t t){
+        auto bit=bp.get();emit(0x50,{t},bit);emit(0xA0,{a,b},-1,bit);bp.put(bit);qp.put(t);
+    }
+    // An exact synthesized gate. These gates are the base of the GKZ construction
+    // and are deliberately not recursively approximated.
+    void exact(V controls,const V &cvs,uint32_t target,bool fresh,bool phase=false,int cond=-1){
+        for(size_t i=0;i<controls.size();i++)if(!cvs[i])x(controls[i]);
+        V work;V active=controls;
+        while(active.size()>2){
+            auto tmp=alloc();ccx(active[0],active[1],tmp,true);work.push_back(tmp);
+            active.erase(active.begin(),active.begin()+2);active.insert(active.begin(),tmp);
+        }
+        if(phase){
+            if(active.empty())emit(0x80,{},-1,cond);
+            if(active.size()==1)emit(0x90,{active[0]},-1,cond);
+            if(active.size()==2)emit(0xA0,active,-1,cond);
+        }else{
+            if(active.empty())x(target);
+            if(active.size()==1)cx(active[0],target);
+            if(active.size()==2)ccx(active[0],active[1],target,fresh);
+        }
+        // The ladder is ((c0 & c1) & c2) & ... .
+        for(size_t j=work.size();j-->0;){
+            auto a=j?work[j-1]:controls[0];
+            auto b=controls[j+1];
+            and_del(a,b,work[j]);
+        }
+        for(size_t i=0;i<controls.size();i++)if(!cvs[i])x(controls[i]);
+    }
+    using Row=std::vector<uint64_t>;
+    using Basis=std::vector<Row>;
+    Basis sample(size_t m){
+        widths[m]++;eligible++;
+        if(k==0 || int(m)<min_controls)return {};
+        replaced++;
+        size_t words=(m+63)/64;
+        Basis pivots(m);
+        for(int j=0;j<k;j++){
+            Row row(words);for(auto &w:row)w=rng();
+            if(m%64)row.back()&=(uint64_t(1)<<(m%64))-1;
+            for(size_t bit=0;bit<m;bit++)if((row[bit/64]>>(bit%64))&1){
+                if(pivots[bit].empty()){pivots[bit]=row;break;}
+                for(size_t w=0;w<words;w++)row[w]^=pivots[bit][w];
+            }
+        }
+        Basis basis;for(auto &r:pivots)if(!r.empty())basis.push_back(std::move(r));
+        ranks[basis.size()]++;
+        return basis;
+    }
+    void apply(const V &controls,const V &cvs,uint32_t target,bool fresh,bool phase,int cond,const Basis &basis){
+        if(k==0 || int(controls.size())<min_controls || basis.size()==controls.size()){
+            exact(controls,cvs,target,fresh,phase,cond);return;
+        }
+        // z_i = x_i XOR cv_i. A predicate match means z=0.
+        V parity;for(size_t j=0;j<basis.size();j++)parity.push_back(alloc());
+        for(size_t i=0;i<controls.size();i++)if(cvs[i])x(controls[i]);
+        for(size_t j=0;j<basis.size();j++)for(size_t i=0;i<controls.size();i++)
+            if((basis[j][i/64]>>(i%64))&1)cx(controls[i],parity[j]);
+        exact(parity,V(parity.size(),0),target,fresh,phase,cond);
+        for(size_t j=0;j<basis.size();j++)for(size_t i=0;i<controls.size();i++)
+            if((basis[j][i/64]>>(i%64))&1)cx(controls[i],parity[j]);
+        for(size_t i=0;i<controls.size();i++)if(cvs[i])x(controls[i]);
+        for(auto q:parity)release(q);
+    }
+    void predicate(const V &controls,const V &cvs,uint32_t target,bool fresh=false,bool phase=false,int cond=-1){
+        auto basis=sample(controls.size());apply(controls,cvs,target,fresh,phase,cond,basis);
+    }
+    V run(size_t id,const V &in){
+        const auto &p=programs.at(id);
+        if(in.size()!=p.nin)throw std::runtime_error("Input size mismatch: "+p.name);
+        const auto &kind=p.kind;
+        if(kind=="composite"){
+            V slots(p.slots);std::copy(in.begin(),in.end(),slots.begin());
+            for(const auto &call:p.calls){
+                V args;args.reserve(call.args.size());for(auto i:call.args)args.push_back(slots[i]);
+                auto out=run(call.child,args);
+                if(out.size()!=call.outs.size())throw std::runtime_error("Output size mismatch: "+programs[call.child].name);
+                for(size_t j=0;j<out.size();j++)slots[call.outs[j]]=out[j];
+            }
+            V out;for(auto j:p.outputs)out.push_back(slots[j]);return out;
+        }
+        if(kind=="identity")return in;
+        if(kind=="alloc"){
+            V out;for(size_t i=0;i<p.nout;i++){auto q=alloc();if(p.data.at(i))x(q);out.push_back(q);}return out;
+        }
+        if(kind=="free"){
+            for(size_t i=0;i<in.size();i++){if(p.data.at(i))x(in[i]);release(in[i]);}return {};
+        }
+        if(kind=="x")for(auto q:in)x(q);
+        else if(kind=="cx")cx(in.at(0),in.at(1));
+        else if(kind=="z")emit(0x10,in);
+        else if(kind=="cz")emit(0x20,in);
+        else if(kind=="fanout")for(size_t i=1;i<in.size();i++)cx(in[0],in[i]);
+        else if(kind=="swap"){
+            size_t n=in.size()/2;for(size_t i=0;i<n;i++)emit(0x22,{in[i],in[i+n]});
+        }
+        else if(kind=="cswap"){
+            size_t n=(in.size()-1)/2;
+            for(size_t i=0;i<n;i++){
+                auto a=in[i+1],b=in[i+1+n];cx(b,a);predicate({in[0],a},{1,1},b);cx(b,a);
+            }
+        }
+        else if(kind=="mcx")predicate(V(in.begin(),in.end()-1),p.data,in.back());
+        else if(kind=="and_init"){
+            auto t=alloc();predicate(in,p.data,t,true);V out=in;out.push_back(t);return out;
+        }
+        else if(kind=="and_del"){
+            auto bit=bp.get();emit(0x50,{in.back()},bit);
+            predicate(V(in.begin(),in.end()-1),p.data,0,false,true,bit);
+            bp.put(bit);qp.put(in.back());return V(in.begin(),in.end()-1);
+        }
+        else if(kind=="equals"){
+            size_t n=(in.size()-1)/2;V c(in.begin(),in.begin()+n);
+            for(size_t i=0;i<n;i++)cx(in[n+i],in[i]);
+            predicate(c,V(n,0),in.back());
+            for(size_t i=0;i<n;i++)cx(in[n+i],in[i]);
+        }
+        else if(kind=="equals_const")predicate(V(in.begin(),in.end()-1),p.data,in.back());
+        else if(kind=="qrom_del"){
+            size_t nsel=p.data.at(0),rows=p.data.at(1),nt=in.size()-nsel;
+            V bits;for(size_t j=0;j<nt;j++){auto bit=bp.get();bits.push_back(bit);emit(0x50,{in[nsel+j]},bit);}
+            V sel(in.begin(),in.begin()+nsel);
+            for(size_t row=0;row<rows;row++){
+                bool any=false;for(size_t j=0;j<nt;j++)any|=p.data.at(2+row*nt+j);
+                if(!any)continue;
+                V cvs;for(size_t j=0;j<nsel;j++)cvs.push_back((row>>(nsel-1-j))&1);
+                auto flag=alloc();auto basis=sample(nsel);
+                apply(sel,cvs,flag,true,false,-1,basis);
+                for(size_t j=0;j<nt;j++)if(p.data.at(2+row*nt+j))emit(0x90,{flag},-1,bits[j]);
+                apply(sel,cvs,flag,false,false,-1,basis);release(flag);
+            }
+            for(size_t j=0;j<nt;j++){bp.put(bits[j]);qp.put(in[nsel+j]);}
+            return sel;
+        }
+        else throw std::runtime_error("Unknown leaf: "+kind);
+        return in;
+    }
+    template<typename T>void raw(std::ofstream &f,const T &v){f.write(reinterpret_cast<const char*>(&v),sizeof(v));}
+    template<typename T>void packet(std::ofstream &f,uint64_t type,const std::vector<T> &v){
+        raw(f,type);uint64_t len=v.size()*sizeof(T);raw(f,len);if(len)f.write(reinterpret_cast<const char*>(v.data()),len);
+    }
+    void save(const std::string &path,const std::map<std::string,V> &regs){
+        std::ofstream f(path,std::ios::binary);if(!f)throw std::runtime_error("Cannot open circuit output");
+        const uint8_t magic[]={0xd7,0x50,0xc7,0xd5,0xc3,0x29,0xd3,0x26,0xe3,0xcc,0x9f,0x68,0x34,0xf2,0xb8,0xbf};
+        f.write(reinterpret_cast<const char*>(magic),16);
+        for(uint32_t v:{2u,qp.size,bp.size,uint32_t(regs.size())})raw(f,v);
+        for(uint64_t v:{uint64_t(ops.size()),uint64_t(q30.size()),uint64_t(q20.size()),uint64_t(q10.size()),uint64_t(bt.size()),uint64_t(bc.size()),0ull,0ull,0ull})raw(f,v);
+        for(const auto &[name,qs]:regs){
+            raw(f,uint64_t(0));raw(f,uint64_t(8+name.size()+4*qs.size()));raw(f,uint32_t(name.size()));raw(f,uint32_t(qs.size()));
+            f.write(name.data(),name.size());for(auto q:qs)raw(f,q|0x80000000u);
+        }
+        packet(f,1,ops);packet(f,2,q30);packet(f,3,q31);packet(f,4,q32);
+        packet(f,5,q20);packet(f,6,q21);packet(f,7,q10);packet(f,8,bt);packet(f,9,bc);
+        packet(f,10,std::vector<uint64_t>{});packet(f,11,std::vector<uint64_t>{0});
+        if(!f)throw std::runtime_error("Writing circuit failed");
+    }
+};
+
+py::dict expand(py::list source,size_t root,int k,uint64_t seed,int min_controls,const std::string &path,
+                py::dict input_sizes,py::dict output_sizes){
+    Emitter e(k,seed,min_controls);
+    for(auto item:source){
+        auto p=py::cast<py::dict>(item);Program v;
+        v.name=py::cast<std::string>(p["name"]);v.kind=py::cast<std::string>(p["kind"]);
+        v.nin=py::cast<size_t>(p["nin"]);v.nout=py::cast<size_t>(p["nout"]);v.slots=py::cast<size_t>(p["slots"]);
+        v.data=py::cast<V>(p["data"]);v.outputs=py::cast<V>(p["outputs"]);
+        for(auto c:py::cast<py::list>(p["ops"])){auto cc=py::cast<py::list>(c);v.calls.push_back({py::cast<size_t>(cc[0]),py::cast<V>(cc[1]),py::cast<V>(cc[2])});}
+        e.programs.push_back(std::move(v));
+    }
+    V input;std::map<std::string,V> inregs,outregs,allregs;
+    for(auto [name,size]:input_sizes){V qs;for(int j=0;j<py::cast<int>(size);j++){auto q=e.qp.get();qs.push_back(q);input.push_back(q);}inregs[py::cast<std::string>(name)]=qs;}
+    V output;
+    {
+        py::gil_scoped_release release;
+        output=e.run(root,input);
+    }
+    size_t offset=0;
+    for(auto [name,size]:output_sizes){auto n=py::cast<int>(size);outregs[py::cast<std::string>(name)]=V(output.begin()+offset,output.begin()+offset+n);offset+=n;}
+    for(auto [key,qs]:inregs)allregs["input_"+key]=qs;
+    for(auto [key,qs]:outregs)allregs["output_"+key]=qs;
+    {py::gil_scoped_release release;e.save(path,allregs);}
+    py::dict r;r["inputs"]=inregs;r["outputs"]=outregs;r["instructions"]=e.ops.size();r["qubits"]=e.qp.size;
+    r["t_count"]=e.t_count;r["original_predicate_sites"]=e.eligible;r["replaced_sites"]=e.replaced;
+    r["control_count_histogram"]=e.widths;r["hash_rank_histogram"]=e.ranks;
+    return r;
+}
+PYBIND11_MODULE(_kickmix_native,m){m.def("expand",&expand);}
