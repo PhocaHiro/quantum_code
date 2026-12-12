@@ -1,0 +1,2108 @@
+{
+  "stages": {
+    "pilot": {
+      "configuration": {
+        "schema": 1,
+        "stage": "pilot",
+        "pairs": [
+          [
+            0,
+            0
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            18,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            27,
+            1
+          ]
+        ],
+        "random_shots_per_pair": 8192,
+        "forced_edge_shots_per_pair": 5,
+        "plan_sha256": "afa43505458193c7dc030e4b31ffb558c814d8aaac809407363d5eefecf0316d",
+        "predicates": {
+          "total": 2069,
+          "by_kind_and_controls": {
+            "controlled_block:257": 1,
+            "equals:256": 4,
+            "equals:512": 1,
+            "mcx:256": 6,
+            "mcx:257": 1,
+            "mcx:512": 3,
+            "mcx:768": 4,
+            "multiflag_init:257": 2048,
+            "multiflag_init:512": 1
+          }
+        },
+        "source_sha256": {
+          "semantic_ecadd.py": "9f9d01892428301f7d81c80702290272079e91bd2f9664735aeb162aa9f140a4",
+          "semantic_native.cpp": "86bedc13c1fb9abbe764e76fbff938140a48d67da546cc69c4653f3039588041",
+          "sweep_semantic_k.py": "14410f03f52bcfa2e8861da250530effb205f682ef368cb4fb583706ff68471b"
+        },
+        "reference_circuit_sha256": "39cb2d16a2d4dbeb00ccffcd07a2304cc4a233d0e115ddaa246956841cfa9963",
+        "input_distribution": "[s]G, s uniform in 0..65535; second point uniform subgroup including identity",
+        "checks": [
+          "all output registers",
+          "phase +1",
+          "all final scratch zero"
+        ],
+        "scope": "one ECAdd core, outer point QROM excluded; no full phase-estimation simulation",
+        "statistical_unit": "one fixed compiled circuit and independent input/measurement trajectories",
+        "holdout": "stage-specific salt; pilot/confirm/refine samples are not pooled",
+        "registered_jst": "2026-11-02T11:15:27.985995+09:00",
+        "environment": {
+          "python": "3.14.3",
+          "packages": {
+            "qualtran": "0.8.0.dev0",
+            "kickmix": "0.1.dev0",
+            "numpy": "2.5.4",
+            "scipy": "1.18.1"
+          }
+        }
+      },
+      "completed": 11,
+      "multiplicity": 11,
+      "configuration_files": [
+        "k_sweep_results/pilot/configuration.json"
+      ]
+    },
+    "confirm": {
+      "configuration": {
+        "schema": 1,
+        "stage": "confirm",
+        "pairs": [
+          [
+            17,
+            1
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            22,
+            3
+          ]
+        ],
+        "random_shots_per_pair": 32768,
+        "forced_edge_shots_per_pair": 5,
+        "plan_sha256": "afa43505458193c7dc030e4b31ffb558c814d8aaac809407363d5eefecf0316d",
+        "predicates": {
+          "total": 2069,
+          "by_kind_and_controls": {
+            "controlled_block:257": 1,
+            "equals:256": 4,
+            "equals:512": 1,
+            "mcx:256": 6,
+            "mcx:257": 1,
+            "mcx:512": 3,
+            "mcx:768": 4,
+            "multiflag_init:257": 2048,
+            "multiflag_init:512": 1
+          }
+        },
+        "source_sha256": {
+          "semantic_ecadd.py": "9f9d01892428301f7d81c80702290272079e91bd2f9664735aeb162aa9f140a4",
+          "semantic_native.cpp": "86bedc13c1fb9abbe764e76fbff938140a48d67da546cc69c4653f3039588041",
+          "sweep_semantic_k.py": "14410f03f52bcfa2e8861da250530effb205f682ef368cb4fb583706ff68471b"
+        },
+        "reference_circuit_sha256": "39cb2d16a2d4dbeb00ccffcd07a2304cc4a233d0e115ddaa246956841cfa9963",
+        "input_distribution": "[s]G, s uniform in 0..65535; second point uniform subgroup including identity",
+        "checks": [
+          "all output registers",
+          "phase +1",
+          "all final scratch zero"
+        ],
+        "scope": "one ECAdd core, outer point QROM excluded; no full phase-estimation simulation",
+        "statistical_unit": "one fixed compiled circuit and independent input/measurement trajectories",
+        "holdout": "stage-specific salt; pilot/confirm/refine samples are not pooled",
+        "registered_jst": "2026-11-02T11:21:39.219684+09:00",
+        "environment": {
+          "python": "3.14.3",
+          "packages": {
+            "qualtran": "0.8.0.dev0",
+            "kickmix": "0.1.dev0",
+            "numpy": "2.5.4",
+            "scipy": "1.18.1"
+          }
+        }
+      },
+      "completed": 12,
+      "multiplicity": 12,
+      "configuration_files": [
+        "k_sweep_results/seed1/confirm/configuration.json",
+        "k_sweep_results/seed2/confirm/configuration.json",
+        "k_sweep_results/seed3/confirm/configuration.json"
+      ]
+    },
+    "refine": {
+      "configuration": {
+        "schema": 1,
+        "stage": "refine",
+        "pairs": [
+          [
+            18,
+            1
+          ],
+          [
+            18,
+            2
+          ],
+          [
+            18,
+            3
+          ]
+        ],
+        "random_shots_per_pair": 8192,
+        "forced_edge_shots_per_pair": 5,
+        "plan_sha256": "afa43505458193c7dc030e4b31ffb558c814d8aaac809407363d5eefecf0316d",
+        "predicates": {
+          "total": 2069,
+          "by_kind_and_controls": {
+            "controlled_block:257": 1,
+            "equals:256": 4,
+            "equals:512": 1,
+            "mcx:256": 6,
+            "mcx:257": 1,
+            "mcx:512": 3,
+            "mcx:768": 4,
+            "multiflag_init:257": 2048,
+            "multiflag_init:512": 1
+          }
+        },
+        "source_sha256": {
+          "semantic_ecadd.py": "9f9d01892428301f7d81c80702290272079e91bd2f9664735aeb162aa9f140a4",
+          "semantic_native.cpp": "86bedc13c1fb9abbe764e76fbff938140a48d67da546cc69c4653f3039588041",
+          "sweep_semantic_k.py": "14410f03f52bcfa2e8861da250530effb205f682ef368cb4fb583706ff68471b"
+        },
+        "reference_circuit_sha256": "39cb2d16a2d4dbeb00ccffcd07a2304cc4a233d0e115ddaa246956841cfa9963",
+        "input_distribution": "[s]G, s uniform in 0..65535; second point uniform subgroup including identity",
+        "checks": [
+          "all output registers",
+          "phase +1",
+          "all final scratch zero"
+        ],
+        "scope": "one ECAdd core, outer point QROM excluded; no full phase-estimation simulation",
+        "statistical_unit": "one fixed compiled circuit and independent input/measurement trajectories",
+        "holdout": "stage-specific salt; pilot/confirm/refine samples are not pooled",
+        "registered_jst": "2026-11-02T11:25:12.173493+09:00",
+        "environment": {
+          "python": "3.14.3",
+          "packages": {
+            "qualtran": "0.8.0.dev0",
+            "kickmix": "0.1.dev0",
+            "numpy": "2.5.4",
+            "scipy": "1.18.1"
+          }
+        }
+      },
+      "completed": 3,
+      "multiplicity": 3,
+      "configuration_files": [
+        "k_sweep_results/seed1/refine/configuration.json",
+        "k_sweep_results/seed2/refine/configuration.json",
+        "k_sweep_results/seed3/refine/configuration.json"
+      ]
+    }
+  },
+  "runs": [
+    {
+      "stage": "pilot",
+      "k": 0,
+      "seed": 0,
+      "failures": 0,
+      "random_shots": 8192,
+      "failure_rate": 0.0,
+      "interval_95": [
+        0.0,
+        0.0004502012967086841
+      ],
+      "interval_95_stage_family": [
+        0.0,
+        0.0007427385261162312
+      ],
+      "upper_95": 0.0003656231183700605,
+      "upper_95_stage_family": 0.0006581851011875843,
+      "upper_delta_2_neg_128": 0.010771986806024515,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 0,
+      "t_count": 41593741,
+      "instructions": 68873387,
+      "simulation_seconds": 26.24195316620171,
+      "circuit_sha256": "39cb2d16a2d4dbeb00ccffcd07a2304cc4a233d0e115ddaa246956841cfa9963",
+      "result_file": "k_sweep_results/pilot/exact.json",
+      "t_reduction_percent": 0.0,
+      "additional_t_reduction_vs_k27": null,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.05131023684169015,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.0006581851011875843,
+          "t_per_success": 41593741.0,
+          "relative_to_error_free_k27": 1.0483079565567226,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0483079565567226,
+            1.0490871540032545
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.05131023684169015
+        },
+        "16": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.010530961619001349,
+          "t_per_success": 665499856.0,
+          "relative_to_error_free_k27": 1.0483079565567226,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0483079565567226,
+            1.060844857776193
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.8209637894670424
+        },
+        "32": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.021061923238002697,
+          "t_per_success": 1330999712.0,
+          "relative_to_error_free_k27": 1.0483079565567226,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0483079565567226,
+            1.0735316900261433
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 8,
+      "seed": 1,
+      "failures": 7976,
+      "random_shots": 8192,
+      "failure_rate": 0.9736328125,
+      "interval_95": [
+        0.969929110587647,
+        0.9769941640311193
+      ],
+      "interval_95_stage_family": [
+        0.9682089544372614,
+        0.9783866390645214
+      ],
+      "upper_95": 0.9764801284023218,
+      "upper_95_stage_family": 0.9780288676899245,
+      "upper_delta_2_neg_128": 0.9906379283765184,
+      "edge_failures": 5,
+      "random_failure_components": {
+        "bit_fail": 7744,
+        "phase_fail": 4146,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 232,
+      "t_count": 39519781,
+      "instructions": 70016167,
+      "simulation_seconds": 26.78024912532419,
+      "circuit_sha256": "7ea66bfc94d5387b2cdfbc01873f887d386001c66025aa190ee2c8ca43d09d2a",
+      "result_file": "k_sweep_results/pilot/k8_seed1.json",
+      "t_reduction_percent": 4.986230981243067,
+      "additional_t_reduction_vs_k27": 157244,
+      "conditional_single_addition_trace_distance_upper_95_family": 1,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.9736328125,
+          "union_upper_95_family": 0.9780288676899245,
+          "t_per_success": 1498824286.8148148,
+          "relative_to_error_free_k27": 37.7756217058818,
+          "relative_to_error_free_k27_interval_95_family": [
+            31.330737407878217,
+            46.08431346802005
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "16": {
+          "independent_any_failure": 1.0,
+          "union_upper_95_family": 1,
+          "t_per_success": 1.1585468256679497e+34,
+          "relative_to_error_free_k27": 1.8249648657944202e+25,
+          "relative_to_error_free_k27_interval_95_family": [
+            9.149522814576945e+23,
+            4.3925683774884954e+26
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 1.0,
+          "union_upper_95_family": 1,
+          "t_per_success": 4.245439604236681e+59,
+          "relative_to_error_free_k27": 3.3437483690472326e+50,
+          "relative_to_error_free_k27_interval_95_family": [
+            8.404685378303392e+47,
+            1.93714278479366e+53
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 12,
+      "seed": 1,
+      "failures": 1879,
+      "random_shots": 8192,
+      "failure_rate": 0.2293701171875,
+      "interval_95": [
+        0.2203023404926096,
+        0.23863078717723324
+      ],
+      "interval_95_stage_family": [
+        0.21632056705090086,
+        0.24279868238566382
+      ],
+      "upper_95": 0.2371423081911664,
+      "upper_95_stage_family": 0.24170811127355116,
+      "upper_delta_2_neg_128": 0.2935649846183502,
+      "edge_failures": 1,
+      "random_failure_components": {
+        "bit_fail": 1335,
+        "phase_fail": 1214,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 544,
+      "t_count": 39552885,
+      "instructions": 72132707,
+      "simulation_seconds": 27.208021209109575,
+      "circuit_sha256": "39f86d2f9df2a24e94b443f4e2e97e1053b19b2647ec778739443cd19830c6b2",
+      "result_file": "k_sweep_results/pilot/k12_seed1.json",
+      "t_reduction_percent": 4.906642083480781,
+      "additional_t_reduction_vs_k27": 124140,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.9832763828620134,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.2293701171875,
+          "union_upper_95_family": 0.24170811127355116,
+          "t_per_success": 51325397.42119436,
+          "relative_to_error_free_k27": 1.293579783796652,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.2720395550569221,
+            1.3165207376244525
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.9832763828620134
+        },
+        "16": {
+          "independent_any_failure": 0.9845284604756916,
+          "union_upper_95_family": 1,
+          "t_per_success": 40903890592.50986,
+          "relative_to_error_free_k27": 64.43258187910676,
+          "relative_to_error_free_k27_interval_95_family": [
+            49.25200084436724,
+            85.36056661661542
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.9997606314647478,
+          "union_upper_95_family": 1,
+          "t_per_success": 5287630300558.407,
+          "relative_to_error_free_k27": 4164.587614430523,
+          "relative_to_error_free_k27_interval_95_family": [
+            2433.3730342116546,
+            7309.2953846337505
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 16,
+      "seed": 1,
+      "failures": 127,
+      "random_shots": 8192,
+      "failure_rate": 0.0155029296875,
+      "interval_95": [
+        0.01294004638191898,
+        0.018418329702531315
+      ],
+      "interval_95_stage_family": [
+        0.011905987978552725,
+        0.019788467035035978
+      ],
+      "upper_95": 0.01794173838909527,
+      "upper_95_stage_family": 0.019424893642576775,
+      "upper_delta_2_neg_128": 0.040573210712574435,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 85,
+        "phase_fail": 84,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 42,
+      "t_count": 39585989,
+      "instructions": 74214319,
+      "simulation_seconds": 27.86327358428389,
+      "circuit_sha256": "c2b7ccf459b1e599e67ac2bc02c4bd41cd30951c464f6f3ca225d05dc981452a",
+      "result_file": "k_sweep_results/pilot/k16_seed1.json",
+      "t_reduction_percent": 4.827053185718495,
+      "additional_t_reduction_vs_k27": 91036,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.2787464341840216,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0155029296875,
+          "union_upper_95_family": 0.019424893642576775,
+          "t_per_success": 40209351.753006816,
+          "relative_to_error_free_k27": 1.0134164986665914,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0097273759432064,
+            1.0178472099034896
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.2787464341840216
+        },
+        "16": {
+          "independent_any_failure": 0.2211912010956082,
+          "union_upper_95_family": 0.3107982982812284,
+          "t_per_success": 813262285.8023906,
+          "relative_to_error_free_k27": 1.2810661298988373,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.2084539894687345,
+            1.3736796675968166
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.3934568547490986,
+          "union_upper_95_family": 0.6215965965624568,
+          "t_per_success": 2088477395.0845625,
+          "relative_to_error_free_k27": 1.6449045410131575,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.4637194406868554,
+            1.8913353582963457
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 18,
+      "seed": 1,
+      "failures": 36,
+      "random_shots": 8192,
+      "failure_rate": 0.00439453125,
+      "interval_95": [
+        0.0030797168896308283,
+        0.006078742205950697
+      ],
+      "interval_95_stage_family": [
+        0.002602567200938465,
+        0.006902621496020285
+      ],
+      "upper_95": 0.005799222058795491,
+      "upper_95_stage_family": 0.006681168730036267,
+      "upper_delta_2_neg_128": 0.021805992020805052,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 24,
+        "phase_fail": 23,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 12,
+      "t_count": 39602541,
+      "instructions": 75242573,
+      "simulation_seconds": 27.915207957848907,
+      "circuit_sha256": "59468062f4d0c3a7bd0ce0aa6eb7d473f4620164c3cda1c3d9e36ebae16e0cba",
+      "result_file": "k_sweep_results/pilot/k18_seed1.json",
+      "t_reduction_percent": 4.7872587368373525,
+      "additional_t_reduction_vs_k27": 74484,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.16347683297686272,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.00439453125,
+          "union_upper_95_family": 0.006681168730036267,
+          "t_per_success": 39777343.78028446,
+          "relative_to_error_free_k27": 1.0025283846327808,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0007272021108005,
+            1.0050602931014583
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.16347683297686272
+        },
+        "16": {
+          "independent_any_failure": 0.06804192513528318,
+          "union_upper_95_family": 0.10689869968058027,
+          "t_per_success": 679902533.2679042,
+          "relative_to_error_free_k27": 1.0709953261174197,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.040619630532571,
+            1.1151019711116448
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.13145414669445088,
+          "union_upper_95_family": 0.21379739936116054,
+          "t_per_success": 1459083947.2400062,
+          "relative_to_error_free_k27": 1.1491883111511056,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.084925900932213,
+            1.2457910768468763
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 20,
+      "seed": 1,
+      "failures": 8,
+      "random_shots": 8192,
+      "failure_rate": 0.0009765625,
+      "interval_95": [
+        0.00042170166321446904,
+        0.001923305771515764
+      ],
+      "interval_95_stage_family": [
+        0.0002748505338237409,
+        0.0024230460344401242
+      ],
+      "upper_95": 0.0017613502070793323,
+      "upper_95_stage_family": 0.0022856504559179832,
+      "upper_delta_2_neg_128": 0.014095341559295104,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 4,
+        "phase_fail": 6,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 4,
+      "t_count": 39619093,
+      "instructions": 76273821,
+      "simulation_seconds": 28.103796500246972,
+      "circuit_sha256": "5a9aa69468d95adf0ace945167aa000ad4f50458f652bcafafb428e63a78eba9",
+      "result_file": "k_sweep_results/pilot/k20_seed1.json",
+      "t_reduction_percent": 4.74746428795621,
+      "additional_t_reduction_vs_k27": 57932,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.09561695364145384,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0009765625,
+          "union_upper_95_family": 0.0022856504559179832,
+          "t_per_success": 39657821.34115347,
+          "relative_to_error_free_k27": 0.9995160005356619,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9988144353721418,
+            1.0009652956817026
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.09561695364145384
+        },
+        "16": {
+          "independent_any_failure": 0.015511078971265304,
+          "union_upper_95_family": 0.03657040729468773,
+          "t_per_success": 643892962.5918036,
+          "relative_to_error_free_k27": 1.0142723695132818,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0029413740935913,
+            1.0380610785025404
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.03078156437167778,
+          "union_upper_95_family": 0.07314081458937546,
+          "t_per_success": 1308075588.9441035,
+          "relative_to_error_free_k27": 1.0302527005112716,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0073622387033705,
+            1.0791464529001624
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 21,
+      "seed": 1,
+      "failures": 6,
+      "random_shots": 8192,
+      "failure_rate": 0.000732421875,
+      "interval_95": [
+        0.00026883183753821047,
+        0.0015934872668981336
+      ],
+      "interval_95_stage_family": [
+        0.00015933283368170157,
+        0.002056186275618109
+      ],
+      "upper_95": 0.0014450894864733088,
+      "upper_95_stage_family": 0.001928344540046761,
+      "upper_delta_2_neg_128": 0.01339404080353292,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 3,
+        "phase_fail": 5,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 3,
+      "t_count": 39627369,
+      "instructions": 76783181,
+      "simulation_seconds": 28.140006584115326,
+      "circuit_sha256": "87414301b66d2dbe922c739d5bb87188b4434ca63cd21ddc10a3c0513a4eee69",
+      "result_file": "k_sweep_results/pilot/k21_seed1.json",
+      "t_reduction_percent": 4.727567063515638,
+      "additional_t_reduction_vs_k27": 49656,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.08782583993442387,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000732421875,
+          "union_upper_95_family": 0.001928344540046761,
+          "t_per_success": 39656414.22526264,
+          "relative_to_error_free_k27": 0.9994805362867464,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9989076536653781,
+            1.0008063391374193
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.08782583993442387
+        },
+        "16": {
+          "independent_any_failure": 0.011654596485779184,
+          "union_upper_95_family": 0.030853512640748176,
+          "t_per_success": 641514496.5976231,
+          "relative_to_error_free_k27": 1.0105257649068056,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0012980813270658,
+            1.0321877317786379
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.023173363352312033,
+          "union_upper_95_family": 0.06170702528149635,
+          "t_per_success": 1298158506.766188,
+          "relative_to_error_free_k27": 1.0224419128309992,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0038541763123245,
+            1.0667465524081878
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 22,
+      "seed": 1,
+      "failures": 2,
+      "random_shots": 8192,
+      "failure_rate": 0.000244140625,
+      "interval_95": [
+        2.956792995183471e-05,
+        0.0008816386910191662
+      ],
+      "interval_95_stage_family": [
+        8.42133634067103e-06,
+        0.0012494410147159403
+      ],
+      "upper_95": 0.0007683280155302084,
+      "upper_95_stage_family": 0.001145932602017017,
+      "upper_delta_2_neg_128": 0.011797021993039869,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 2,
+        "phase_fail": 1,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 0,
+      "t_count": 39635645,
+      "instructions": 77278323,
+      "simulation_seconds": 28.407328540924937,
+      "circuit_sha256": "b0a93068fe1731f3497ce3c0bb24ec728e1a3efc6bcb10caf67c3db45b1b3b4d",
+      "result_file": "k_sweep_results/pilot/k22_seed1.json",
+      "t_reduction_percent": 4.707669839075066,
+      "additional_t_reduction_vs_k27": 41380,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.0677032525663876,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000244140625,
+          "union_upper_95_family": 0.001145932602017017,
+          "t_per_success": 39645324.03418803,
+          "relative_to_error_free_k27": 0.9992010246279309,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9989654916896761,
+            1.0002067784374542
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.0677032525663876
+        },
+        "16": {
+          "independent_any_failure": 0.0038991055852373295,
+          "union_upper_95_family": 0.018334921632272273,
+          "t_per_success": 636652696.0831543,
+          "relative_to_error_free_k27": 1.0028673648086555,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9990916895575199,
+            1.0191409742110469
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.00778300814610983,
+          "union_upper_95_family": 0.03666984326454455,
+          "t_per_success": 1278289578.2002196,
+          "relative_to_error_free_k27": 1.0067929568498863,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9992263181886645,
+            1.039732684298812
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 23,
+      "seed": 1,
+      "failures": 0,
+      "random_shots": 8192,
+      "failure_rate": 0.0,
+      "interval_95": [
+        0.0,
+        0.0004502012967086841
+      ],
+      "interval_95_stage_family": [
+        0.0,
+        0.0007427385261162312
+      ],
+      "upper_95": 0.0003656231183700605,
+      "upper_95_stage_family": 0.0006581851011875843,
+      "upper_delta_2_neg_128": 0.010771986806024515,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 0,
+      "t_count": 39643921,
+      "instructions": 77785551,
+      "simulation_seconds": 28.29007291700691,
+      "circuit_sha256": "5416c3761aa5b73b6fbc3f877b394c4f796f06a6532d697aeb00d3be8a8fa384",
+      "result_file": "k_sweep_results/pilot/k23_seed1.json",
+      "t_reduction_percent": 4.687772614634495,
+      "additional_t_reduction_vs_k27": 33104,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.05131023684169015,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.0006581851011875843,
+          "t_per_success": 39643921.0,
+          "relative_to_error_free_k27": 0.9991656632522221,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9991656632522221,
+            0.9999083336942415
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.05131023684169015
+        },
+        "16": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.010530961619001349,
+          "t_per_success": 634302736.0,
+          "relative_to_error_free_k27": 0.9991656632522221,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9991656632522221,
+            1.0111148630496025
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.8209637894670424
+        },
+        "32": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.021061923238002697,
+          "t_per_success": 1268605472.0,
+          "relative_to_error_free_k27": 0.9991656632522221,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9991656632522221,
+            1.0232069654516749
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 24,
+      "seed": 1,
+      "failures": 0,
+      "random_shots": 8192,
+      "failure_rate": 0.0,
+      "interval_95": [
+        0.0,
+        0.0004502012967086841
+      ],
+      "interval_95_stage_family": [
+        0.0,
+        0.0007427385261162312
+      ],
+      "upper_95": 0.0003656231183700605,
+      "upper_95_stage_family": 0.0006581851011875843,
+      "upper_delta_2_neg_128": 0.010771986806024515,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 0,
+      "t_count": 39652197,
+      "instructions": 78296797,
+      "simulation_seconds": 28.80715520819649,
+      "circuit_sha256": "ca54deedaa8b552a7a46564b8d0f3ff410a72317b9801d9c60116fcdf790d7a3",
+      "result_file": "k_sweep_results/pilot/k24_seed1.json",
+      "t_reduction_percent": 4.667875390193924,
+      "additional_t_reduction_vs_k27": 24828,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.05131023684169015,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.0006581851011875843,
+          "t_per_success": 39652197.0,
+          "relative_to_error_free_k27": 0.9993742474391666,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9993742474391666,
+            1.0001170729198507
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.05131023684169015
+        },
+        "16": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.010530961619001349,
+          "t_per_success": 634435152.0,
+          "relative_to_error_free_k27": 0.9993742474391666,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9993742474391666,
+            1.0113259417319205
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.8209637894670424
+        },
+        "32": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.021061923238002697,
+          "t_per_success": 1268870304.0,
+          "relative_to_error_free_k27": 0.9993742474391666,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9993742474391666,
+            1.02342056846148
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "k": 27,
+      "seed": 1,
+      "failures": 0,
+      "random_shots": 8192,
+      "failure_rate": 0.0,
+      "interval_95": [
+        0.0,
+        0.0004502012967086841
+      ],
+      "interval_95_stage_family": [
+        0.0,
+        0.0007427385261162312
+      ],
+      "upper_95": 0.0003656231183700605,
+      "upper_95_stage_family": 0.0006581851011875843,
+      "upper_delta_2_neg_128": 0.010771986806024515,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 0,
+      "t_count": 39677025,
+      "instructions": 79781803,
+      "simulation_seconds": 28.91960783302784,
+      "circuit_sha256": "c579b5f9e8575ba75b22e256b61936f66af10926b756af597ecc77ccaa05089c",
+      "result_file": "k_sweep_results/pilot/k27_seed1.json",
+      "t_reduction_percent": 4.608183716872209,
+      "additional_t_reduction_vs_k27": 0,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.05131023684169015,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.0006581851011875843,
+          "t_per_success": 39677025.0,
+          "relative_to_error_free_k27": 1.0,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0,
+            1.0007432905966784
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.05131023684169015
+        },
+        "16": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.010530961619001349,
+          "t_per_success": 634832400.0,
+          "relative_to_error_free_k27": 1.0,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0,
+            1.0119591777788743
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.8209637894670424
+        },
+        "32": {
+          "independent_any_failure": 0.0,
+          "union_upper_95_family": 0.021061923238002697,
+          "t_per_success": 1269664800.0,
+          "relative_to_error_free_k27": 1.0,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0,
+            1.0240613774908955
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 17,
+      "seed": 1,
+      "failures": 308,
+      "random_shots": 32768,
+      "failure_rate": 0.0093994140625,
+      "interval_95": [
+        0.008383049759155072,
+        0.010504106968343809
+      ],
+      "interval_95_stage_family": [
+        0.007943672598662096,
+        0.01103140485310172
+      ],
+      "upper_95": 0.010324507316119572,
+      "upper_95_stage_family": 0.010897601830145156,
+      "upper_delta_2_neg_128": 0.01816966534790472,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 202,
+        "phase_fail": 203,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 106,
+      "t_count": 39594265,
+      "instructions": 74731899,
+      "simulation_seconds": 108.73319579195231,
+      "circuit_sha256": "d9b29228f7f3e5fc38a6333d53d2121b0e7fa7d782c93dceb021019641d606ee",
+      "result_file": "k_sweep_results/seed1/confirm/k17_seed1.json",
+      "t_reduction_percent": 4.807155961277924,
+      "additional_t_reduction_vs_k27": 82760,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.20878315861338198,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0093994140625,
+          "union_upper_95_family": 0.010897601830145156,
+          "t_per_success": 39969959.196549594,
+          "relative_to_error_free_k27": 1.00738296776408,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0059047360189335,
+            1.009045345855829
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.20878315861338198
+        },
+        "16": {
+          "independent_any_failure": 0.140239895831747,
+          "union_upper_95_family": 0.1743616292823225,
+          "t_per_success": 736843029.734285,
+          "relative_to_error_free_k27": 1.1606890727919448,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.1337358551520234,
+            1.1917171043729073
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.26081256328059477,
+          "union_upper_95_family": 0.348723258564645,
+          "t_per_success": 1714066577.7859507,
+          "relative_to_error_free_k27": 1.3500150415967669,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.2880436446209116,
+            1.4231581396895523
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 17,
+      "seed": 2,
+      "failures": 254,
+      "random_shots": 32768,
+      "failure_rate": 0.00775146484375,
+      "interval_95": [
+        0.006830479677350553,
+        0.008761241192965548
+      ],
+      "interval_95_stage_family": [
+        0.006435164738769561,
+        0.009244840137837778
+      ],
+      "upper_95": 0.008596877414726149,
+      "upper_95_stage_family": 0.009121983733347184,
+      "upper_delta_2_neg_128": 0.015903824627594983,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 174,
+        "phase_fail": 178,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 80,
+      "t_count": 39594265,
+      "instructions": 74731723,
+      "simulation_seconds": 108.96639750013128,
+      "circuit_sha256": "2482f491609fa251dcbb50aa48449fea71fdb3b7ea9d5ec66c6ee2c4b1bede6b",
+      "result_file": "k_sweep_results/seed2/confirm/k17_seed2.json",
+      "t_reduction_percent": 4.807155961277924,
+      "additional_t_reduction_vs_k27": 82760,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.1910181534131998,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.00775146484375,
+          "union_upper_95_family": 0.009121983733347184,
+          "t_per_success": 39903576.167804636,
+          "relative_to_error_free_k27": 1.0057098829311077,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0043774927563551,
+            1.0072257996308485
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.1910181534131998
+        },
+        "16": {
+          "independent_any_failure": 0.11706758161729917,
+          "union_upper_95_family": 0.14595173973355494,
+          "t_per_success": 717504790.6389256,
+          "relative_to_error_free_k27": 1.13022711291819,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.1065060348393536,
+            1.157795078536554
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.22043034456887534,
+          "union_upper_95_family": 0.29190347946710987,
+          "t_per_success": 1625276806.4699788,
+          "relative_to_error_free_k27": 1.280083378282188,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.2269147553027586,
+            1.343291337197454
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 17,
+      "seed": 3,
+      "failures": 234,
+      "random_shots": 32768,
+      "failure_rate": 0.00714111328125,
+      "interval_95": [
+        0.006258064082147606,
+        0.008113139355154717
+      ],
+      "interval_95_stage_family": [
+        0.005880268276718501,
+        0.008579359310752687
+      ],
+      "upper_95": 0.00795483512406759,
+      "upper_95_stage_family": 0.008460856215645449,
+      "upper_delta_2_neg_128": 0.01504802627199902,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 154,
+        "phase_fail": 154,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 80,
+      "t_count": 39594265,
+      "instructions": 74733325,
+      "simulation_seconds": 108.87513341708109,
+      "circuit_sha256": "e6e0db9180b2b9e1cf3c07cb885c8170172da0c681adc75bf1ad083775e44d47",
+      "result_file": "k_sweep_results/seed3/confirm/k17_seed3.json",
+      "t_reduction_percent": 4.807155961277924,
+      "additional_t_reduction_vs_k27": 82760,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.18396582525725205,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.00714111328125,
+          "union_upper_95_family": 0.008460856215645449,
+          "t_per_success": 39879045.78348804,
+          "relative_to_error_free_k27": 1.0050916313279044,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.003816870630559,
+            1.0065497097546745
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.18396582525725205
+        },
+        "16": {
+          "independent_any_failure": 0.10833763190918844,
+          "union_upper_95_family": 0.13537369945032718,
+          "t_per_success": 710479955.9461504,
+          "relative_to_error_free_k27": 1.1191614604833502,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.096665247249387,
+            1.14542295488133
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.20493822133068607,
+          "union_upper_95_family": 0.27074739890065436,
+          "t_per_success": 1593607583.703233,
+          "relative_to_error_free_k27": 1.255140399027549,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.2051884971524929,
+            1.314736077126016
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 20,
+      "seed": 1,
+      "failures": 23,
+      "random_shots": 32768,
+      "failure_rate": 0.000701904296875,
+      "interval_95": [
+        0.00044499750401441113,
+        0.0010530160751140954
+      ],
+      "interval_95_stage_family": [
+        0.0003548875197469021,
+        0.001234061761061355
+      ],
+      "upper_95": 0.0009942815599232732,
+      "upper_95_stage_family": 0.0011869294785341379,
+      "upper_delta_2_neg_128": 0.004659145314233918,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 13,
+        "phase_fail": 18,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 10,
+      "t_count": 39619093,
+      "instructions": 76273821,
+      "simulation_seconds": 113.98846645886078,
+      "circuit_sha256": "5a9aa69468d95adf0ace945167aa000ad4f50458f652bcafafb428e63a78eba9",
+      "result_file": "k_sweep_results/seed1/confirm/k20_seed1.json",
+      "t_reduction_percent": 4.74746428795621,
+      "additional_t_reduction_vs_k27": 57932,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.06890368578049037,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000701904296875,
+          "union_upper_95_family": 0.0011869294785341379,
+          "t_per_success": 39646921.344449535,
+          "relative_to_error_free_k27": 0.9992412824411492,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9988944058495699,
+            0.9997736931758522
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.06890368578049037
+        },
+        "16": {
+          "independent_any_failure": 0.011171541603835716,
+          "union_upper_95_family": 0.018990871656546206,
+          "t_per_success": 641067196.8605824,
+          "relative_to_error_free_k27": 1.0098211699033988,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0042269603396525,
+            1.0184644229034456
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.0222182798658652,
+          "union_upper_95_family": 0.03798174331309241,
+          "t_per_success": 1296619633.9056923,
+          "relative_to_error_free_k27": 1.0212298820174366,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0099463998136562,
+            1.0387865017852351
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 20,
+      "seed": 2,
+      "failures": 29,
+      "random_shots": 32768,
+      "failure_rate": 0.000885009765625,
+      "interval_95": [
+        0.0005927825356762429,
+        0.0012707763157521637
+      ],
+      "interval_95_stage_family": [
+        0.00048665945094956465,
+        0.0014676324151984364
+      ],
+      "upper_95": 0.001206500602406469,
+      "upper_95_stage_family": 0.0014165526058125327,
+      "upper_delta_2_neg_128": 0.005051809579751543,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 26,
+        "phase_fail": 17,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 3,
+      "t_count": 39619093,
+      "instructions": 76268835,
+      "simulation_seconds": 113.99182162480429,
+      "circuit_sha256": "7d7c73ebe6015a57fb4938a84e870e9959778cc8e453db79b18354023a72d66a",
+      "result_file": "k_sweep_results/seed2/confirm/k20_seed2.json",
+      "t_reduction_percent": 4.74746428795621,
+      "additional_t_reduction_vs_k27": 57932,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.07527423479019983,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000885009765625,
+          "union_upper_95_family": 0.0014165526058125327,
+          "t_per_success": 39654187.343046516,
+          "relative_to_error_free_k27": 0.9994244110551765,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9990260961828415,
+            1.0000075541933664
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.07527423479019983
+        },
+        "16": {
+          "independent_any_failure": 0.01406655424078476,
+          "union_upper_95_family": 0.022664841693000523,
+          "t_per_success": 642949573.043303,
+          "relative_to_error_free_k27": 1.0127863244587123,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0063473498380466,
+            1.0222828459726074
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.02793524053336058,
+          "union_upper_95_family": 0.045329683386001046,
+          "t_per_success": 1304245384.5314105,
+          "relative_to_error_free_k27": 1.0272359953047532,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0142158342222318,
+            1.0465903325248693
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 20,
+      "seed": 3,
+      "failures": 24,
+      "random_shots": 32768,
+      "failure_rate": 0.000732421875,
+      "interval_95": [
+        0.00046933111337199123,
+        0.001089590957744532
+      ],
+      "interval_95_stage_family": [
+        0.0003764236130858389,
+        0.0012733974554087132
+      ],
+      "upper_95": 0.0010298883125457387,
+      "upper_95_stage_family": 0.001225576087924224,
+      "upper_delta_2_neg_128": 0.0047260632743426545,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 17,
+        "phase_fail": 15,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 7,
+      "t_count": 39619093,
+      "instructions": 76269335,
+      "simulation_seconds": 113.85732500022277,
+      "circuit_sha256": "c2b23b6806348ee52ab31d4c8c51ac2355132d3bac5923bb8d2fa622046a55ac",
+      "result_file": "k_sweep_results/seed3/confirm/k20_seed3.json",
+      "t_reduction_percent": 4.74746428795621,
+      "additional_t_reduction_vs_k27": 57932,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.07001645772028814,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000732421875,
+          "union_upper_95_family": 0.001225576087924224,
+          "t_per_success": 39648132.15929636,
+          "relative_to_error_free_k27": 0.9992717992162055,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9989159262335104,
+            0.9998130701107523
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.07001645772028814
+        },
+        "16": {
+          "independent_any_failure": 0.011654596485779184,
+          "union_upper_95_family": 0.019609217406787584,
+          "t_per_success": 641380519.1444684,
+          "relative_to_error_free_k27": 1.0103147210893275,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0045731805922766,
+            1.0191064218871386
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.023173363352312033,
+          "union_upper_95_family": 0.03921843481357517,
+          "t_per_success": 1297887392.128171,
+          "relative_to_error_free_k27": 1.0222283803789558,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0106429040643308,
+            1.0400965329593042
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 21,
+      "seed": 1,
+      "failures": 23,
+      "random_shots": 32768,
+      "failure_rate": 0.000701904296875,
+      "interval_95": [
+        0.00044499750401441113,
+        0.0010530160751140954
+      ],
+      "interval_95_stage_family": [
+        0.0003548875197469021,
+        0.001234061761061355
+      ],
+      "upper_95": 0.0009942815599232732,
+      "upper_95_stage_family": 0.0011869294785341379,
+      "upper_delta_2_neg_128": 0.004659145314233918,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 16,
+        "phase_fail": 14,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 7,
+      "t_count": 39627369,
+      "instructions": 76783181,
+      "simulation_seconds": 110.93178808316588,
+      "circuit_sha256": "87414301b66d2dbe922c739d5bb87188b4434ca63cd21ddc10a3c0513a4eee69",
+      "result_file": "k_sweep_results/seed1/confirm/k21_seed1.json",
+      "t_reduction_percent": 4.727567063515638,
+      "additional_t_reduction_vs_k27": 49656,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.06890368578049037,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000701904296875,
+          "union_upper_95_family": 0.0011869294785341379,
+          "t_per_success": 39655203.157489695,
+          "relative_to_error_free_k27": 0.9994500131370659,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9991030640867186,
+            0.9999825350866128
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.06890368578049037
+        },
+        "16": {
+          "independent_any_failure": 0.011171541603835716,
+          "union_upper_95_family": 0.018990871656546206,
+          "t_per_success": 641201108.8641009,
+          "relative_to_error_free_k27": 1.0100321106233723,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0044367324897563,
+            1.018677169105484
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.0222182798658652,
+          "union_upper_95_family": 0.03798174331309241,
+          "t_per_success": 1296890483.722729,
+          "relative_to_error_free_k27": 1.0214432058939722,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0101573666928036,
+            1.0390034930497443
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 21,
+      "seed": 2,
+      "failures": 29,
+      "random_shots": 32768,
+      "failure_rate": 0.000885009765625,
+      "interval_95": [
+        0.0005927825356762429,
+        0.0012707763157521637
+      ],
+      "interval_95_stage_family": [
+        0.00048665945094956465,
+        0.0014676324151984364
+      ],
+      "upper_95": 0.001206500602406469,
+      "upper_95_stage_family": 0.0014165526058125327,
+      "upper_delta_2_neg_128": 0.005051809579751543,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 20,
+        "phase_fail": 19,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 9,
+      "t_count": 39627369,
+      "instructions": 76783397,
+      "simulation_seconds": 111.12089916598052,
+      "circuit_sha256": "651f8ba05abe99a726c178fa32ed1bfa788259b5bc32839ef7a3761c27c5aeb9",
+      "result_file": "k_sweep_results/seed2/confirm/k21_seed2.json",
+      "t_reduction_percent": 4.727567063515638,
+      "additional_t_reduction_vs_k27": 49656,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.07527423479019983,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000885009765625,
+          "union_upper_95_family": 0.0014165526058125327,
+          "t_per_success": 39662470.67387519,
+          "relative_to_error_free_k27": 0.99963318000468,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9992347819286764,
+            1.000216444955164
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.07527423479019983
+        },
+        "16": {
+          "independent_any_failure": 0.01406655424078476,
+          "union_upper_95_family": 0.022664841693000523,
+          "t_per_success": 643083878.254846,
+          "relative_to_error_free_k27": 1.0129978845674008,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.006557564914582,
+            1.022496389801924
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.02793524053336058,
+          "union_upper_95_family": 0.045329683386001046,
+          "t_per_success": 1304517827.2852712,
+          "relative_to_error_free_k27": 1.0274505737933912,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.014427692940048,
+            1.0468089539252121
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 21,
+      "seed": 3,
+      "failures": 19,
+      "random_shots": 32768,
+      "failure_rate": 0.000579833984375,
+      "interval_95": [
+        0.0003491328914734065,
+        0.0009053351532980717
+      ],
+      "interval_95_stage_family": [
+        0.0002708416345357608,
+        0.0010747231233530616
+      ],
+      "upper_95": 0.0008506915959181166,
+      "upper_95_stage_family": 0.0010304992529616835,
+      "upper_delta_2_neg_128": 0.004384400198888944,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 11,
+        "phase_fail": 12,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 8,
+      "t_count": 39627369,
+      "instructions": 76777211,
+      "simulation_seconds": 110.91294925007969,
+      "circuit_sha256": "8e093bf534a5540ae9577bb0fb4e1748051d01c8b63832d6b35038f6522be79b",
+      "result_file": "k_sweep_results/seed3/confirm/k21_seed3.json",
+      "t_reduction_percent": 4.727567063515638,
+      "additional_t_reduction_vs_k27": 49656,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.06420278040588845,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000579833984375,
+          "union_upper_95_family": 0.0010304992529616835,
+          "t_per_success": 39650359.62600385,
+          "relative_to_error_free_k27": 0.9993279391790046,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9990190708364111,
+            0.9998230278055766
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.06420278040588845
+        },
+        "16": {
+          "independent_any_failure": 0.009237107819551912,
+          "union_upper_95_family": 0.016487988047386937,
+          "t_per_success": 639949183.6080215,
+          "relative_to_error_free_k27": 1.0080600542883784,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0030865177089565,
+            1.0160804488185382
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.018388891478233797,
+          "union_upper_95_family": 0.03297597609477387,
+          "t_per_success": 1291831150.8410172,
+          "relative_to_error_free_k27": 1.0174584274849687,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0074433825625468,
+            1.0337131758051368
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 22,
+      "seed": 1,
+      "failures": 9,
+      "random_shots": 32768,
+      "failure_rate": 0.000274658203125,
+      "interval_95": [
+        0.00012559866522160947,
+        0.0005213225047902131
+      ],
+      "interval_95_stage_family": [
+        8.346736702473377e-05,
+        0.0006550549395670784
+      ],
+      "upper_95": 0.00047923613210917637,
+      "upper_95_stage_family": 0.0006197071588148473,
+      "upper_delta_2_neg_128": 0.003625865529067345,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 4,
+        "phase_fail": 6,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 5,
+      "t_count": 39635645,
+      "instructions": 77278323,
+      "simulation_seconds": 111.93326733307913,
+      "circuit_sha256": "b0a93068fe1731f3497ce3c0bb24ec728e1a3efc6bcb10caf67c3db45b1b3b4d",
+      "result_file": "k_sweep_results/seed1/confirm/k22_seed1.json",
+      "t_reduction_percent": 4.707669839075066,
+      "additional_t_reduction_vs_k27": 41380,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.0497878362178895,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000274658203125,
+          "union_upper_95_family": 0.0006197071588148473,
+          "t_per_success": 39646534.24585611,
+          "relative_to_error_free_k27": 0.99923152620077,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9990404663425544,
+            0.9996118797647675
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.0497878362178895
+        },
+        "16": {
+          "independent_any_failure": 0.004385490387103035,
+          "union_upper_95_family": 0.009915314541037556,
+          "t_per_success": 636963718.2633774,
+          "relative_to_error_free_k27": 1.0033572928278038,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.000292111110873,
+            1.0094855535352765
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.796605379486232
+        },
+        "32": {
+          "independent_any_failure": 0.008751748248270698,
+          "union_upper_95_family": 0.019830629082075113,
+          "t_per_success": 1279538841.8174706,
+          "relative_to_error_free_k27": 1.0077768886854788,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0016289273277803,
+            1.020124992507143
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 22,
+      "seed": 2,
+      "failures": 9,
+      "random_shots": 32768,
+      "failure_rate": 0.000274658203125,
+      "interval_95": [
+        0.00012559866522160947,
+        0.0005213225047902131
+      ],
+      "interval_95_stage_family": [
+        8.346736702473377e-05,
+        0.0006550549395670784
+      ],
+      "upper_95": 0.00047923613210917637,
+      "upper_95_stage_family": 0.0006197071588148473,
+      "upper_delta_2_neg_128": 0.003625865529067345,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 5,
+        "phase_fail": 9,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 4,
+      "t_count": 39635645,
+      "instructions": 77288875,
+      "simulation_seconds": 112.15691037522629,
+      "circuit_sha256": "7647b8d9214e4d22dffada0e5f2cdfba6d4b852bc36f22e691be1d7b1a093a99",
+      "result_file": "k_sweep_results/seed2/confirm/k22_seed2.json",
+      "t_reduction_percent": 4.707669839075066,
+      "additional_t_reduction_vs_k27": 41380,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.0497878362178895,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000274658203125,
+          "union_upper_95_family": 0.0006197071588148473,
+          "t_per_success": 39646534.24585611,
+          "relative_to_error_free_k27": 0.99923152620077,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9990404663425544,
+            0.9996118797647675
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.0497878362178895
+        },
+        "16": {
+          "independent_any_failure": 0.004385490387103035,
+          "union_upper_95_family": 0.009915314541037556,
+          "t_per_success": 636963718.2633774,
+          "relative_to_error_free_k27": 1.0033572928278038,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.000292111110873,
+            1.0094855535352765
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.796605379486232
+        },
+        "32": {
+          "independent_any_failure": 0.008751748248270698,
+          "union_upper_95_family": 0.019830629082075113,
+          "t_per_success": 1279538841.8174706,
+          "relative_to_error_free_k27": 1.0077768886854788,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0016289273277803,
+            1.020124992507143
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "confirm",
+      "k": 22,
+      "seed": 3,
+      "failures": 9,
+      "random_shots": 32768,
+      "failure_rate": 0.000274658203125,
+      "interval_95": [
+        0.00012559866522160947,
+        0.0005213225047902131
+      ],
+      "interval_95_stage_family": [
+        8.346736702473377e-05,
+        0.0006550549395670784
+      ],
+      "upper_95": 0.00047923613210917637,
+      "upper_95_stage_family": 0.0006197071588148473,
+      "upper_delta_2_neg_128": 0.003625865529067345,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 8,
+        "phase_fail": 8,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 1,
+      "t_count": 39635645,
+      "instructions": 77281983,
+      "simulation_seconds": 112.0463249576278,
+      "circuit_sha256": "b1afb57e4cb8e565e8530d0165a680dab6dd5bf76b1638a8ae29e4d3326f2450",
+      "result_file": "k_sweep_results/seed3/confirm/k22_seed3.json",
+      "t_reduction_percent": 4.707669839075066,
+      "additional_t_reduction_vs_k27": 41380,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.0497878362178895,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.000274658203125,
+          "union_upper_95_family": 0.0006197071588148473,
+          "t_per_success": 39646534.24585611,
+          "relative_to_error_free_k27": 0.99923152620077,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9990404663425544,
+            0.9996118797647675
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.0497878362178895
+        },
+        "16": {
+          "independent_any_failure": 0.004385490387103035,
+          "union_upper_95_family": 0.009915314541037556,
+          "t_per_success": 636963718.2633774,
+          "relative_to_error_free_k27": 1.0033572928278038,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.000292111110873,
+            1.0094855535352765
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.796605379486232
+        },
+        "32": {
+          "independent_any_failure": 0.008751748248270698,
+          "union_upper_95_family": 0.019830629082075113,
+          "t_per_success": 1279538841.8174706,
+          "relative_to_error_free_k27": 1.0077768886854788,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0016289273277803,
+            1.020124992507143
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "refine",
+      "k": 18,
+      "seed": 1,
+      "failures": 37,
+      "random_shots": 8192,
+      "failure_rate": 0.0045166015625,
+      "interval_95": [
+        0.0031820383718720218,
+        0.006220218068887891
+      ],
+      "interval_95_stage_family": [
+        0.00293481496318147,
+        0.006623503723835355
+      ],
+      "upper_95": 0.005937594946143302,
+      "upper_95_stage_family": 0.006374462496326353,
+      "upper_delta_2_neg_128": 0.022045998755972546,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 27,
+        "phase_fail": 22,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 10,
+      "t_count": 39602541,
+      "instructions": 75242573,
+      "simulation_seconds": 29.70492708310485,
+      "circuit_sha256": "59468062f4d0c3a7bd0ce0aa6eb7d473f4620164c3cda1c3d9e36ebae16e0cba",
+      "result_file": "k_sweep_results/seed1/refine/k18_seed1.json",
+      "t_reduction_percent": 4.7872587368373525,
+      "additional_t_reduction_vs_k27": 74484,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.15968046212766737,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0045166015625,
+          "union_upper_95_family": 0.006374462496326353,
+          "t_per_success": 39782221.44353157,
+          "relative_to_error_free_k27": 1.0026513188307735,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0010606701513125,
+            1.0047778924296351
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.15968046212766737
+        },
+        "16": {
+          "independent_any_failure": 0.06986850986468601,
+          "union_upper_95_family": 0.10199139994122165,
+          "t_per_success": 681237720.3870595,
+          "relative_to_error_free_k27": 1.0730985381134603,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0461816976670877,
+            1.1100994007567284
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.1348554110586603,
+          "union_upper_95_family": 0.2039827998824433,
+          "t_per_success": 1464820248.7756953,
+          "relative_to_error_free_k27": 1.1537062764721013,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0965546601937193,
+            1.2346384140082545
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "refine",
+      "k": 18,
+      "seed": 2,
+      "failures": 23,
+      "random_shots": 8192,
+      "failure_rate": 0.0028076171875,
+      "interval_95": [
+        0.0017805953202140873,
+        0.004209843846973124
+      ],
+      "interval_95_stage_family": [
+        0.0016007346485578076,
+        0.004547081379546782
+      ],
+      "upper_95": 0.003975380309578231,
+      "upper_95_stage_family": 0.004338468583469374,
+      "upper_delta_2_neg_128": 0.01852611385300866,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 15,
+        "phase_fail": 19,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 8,
+      "t_count": 39602541,
+      "instructions": 75249921,
+      "simulation_seconds": 29.742224874906242,
+      "circuit_sha256": "d6c1da1897c8a1aedf30fbce63c5434f27f87b5589e209e13eddadf0ea1c74e6",
+      "result_file": "k_sweep_results/seed2/refine/k18_seed2.json",
+      "t_reduction_percent": 4.7872587368373525,
+      "additional_t_reduction_vs_k27": 74484,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.13173410467254673,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0028076171875,
+          "union_upper_95_family": 0.004338468583469374,
+          "t_per_success": 39714042.82923246,
+          "relative_to_error_free_k27": 1.000932978952743,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9997230336163709,
+            1.0026820190559556
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.13173410467254673
+        },
+        "16": {
+          "independent_any_failure": 0.043988230676543325,
+          "union_upper_95_family": 0.06941549733550999,
+          "t_per_success": 662795873.7876314,
+          "relative_to_error_free_k27": 1.0440485926484397,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0240376086610599,
+            1.0736243748850272
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.08604149691503386,
+          "union_upper_95_family": 0.13883099467101997,
+          "t_per_success": 1386585176.1567202,
+          "relative_to_error_free_k27": 1.0920875936363048,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0506253184026628,
+            1.154837225400686
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    },
+    {
+      "stage": "refine",
+      "k": 18,
+      "seed": 3,
+      "failures": 24,
+      "random_shots": 8192,
+      "failure_rate": 0.0029296875,
+      "interval_95": [
+        0.0018779803343226293,
+        0.004356026503683477
+      ],
+      "interval_95_stage_family": [
+        0.0016927319821771888,
+        0.004698540360068347
+      ],
+      "upper_95": 0.004117713228037513,
+      "upper_95_stage_family": 0.004486698390480499,
+      "upper_delta_2_neg_128": 0.0187911650986381,
+      "edge_failures": 0,
+      "random_failure_components": {
+        "bit_fail": 14,
+        "phase_fail": 19,
+        "scratch_fail": 0
+      },
+      "random_phase_only_failures": 10,
+      "t_count": 39602541,
+      "instructions": 75244039,
+      "simulation_seconds": 29.666295791976154,
+      "circuit_sha256": "13d4bad5b95417ec8c2b5ebb65ceae5710f325cf0f20da7f72ef5e9cf04eb229",
+      "result_file": "k_sweep_results/seed3/refine/k18_seed3.json",
+      "t_reduction_percent": 4.7872587368373525,
+      "additional_t_reduction_vs_k27": 74484,
+      "conditional_single_addition_trace_distance_upper_95_family": 0.1339656432146765,
+      "trajectory_only_models": {
+        "1": {
+          "independent_any_failure": 0.0029296875,
+          "union_upper_95_family": 0.004486698390480499,
+          "t_per_success": 39718904.97943193,
+          "relative_to_error_free_k27": 1.0010555221676003,
+          "relative_to_error_free_k27_interval_95_family": [
+            0.9998151614174969,
+            1.0028346011655493
+          ],
+          "conditional_hybrid_trace_distance_upper": 0.1339656432146765
+        },
+        "16": {
+          "independent_any_failure": 0.045858980195592,
+          "union_upper_95_family": 0.07178717424768799,
+          "t_per_success": 664095393.4984283,
+          "relative_to_error_free_k27": 1.0460956206684289,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0255485481949695,
+            1.076241403463913
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        },
+        "32": {
+          "independent_any_failure": 0.0896149143266043,
+          "union_upper_95_family": 0.14357434849537598,
+          "t_per_success": 1392027760.4972126,
+          "relative_to_error_free_k27": 1.096374224517536,
+          "relative_to_error_free_k27_interval_95_family": [
+            1.0537279435821645,
+            1.1604740673883196
+          ],
+          "conditional_hybrid_trace_distance_upper": 1
+        }
+      }
+    }
+  ],
+  "t_exact": 41593741,
+  "t_k27": 39677025,
+  "random_shots_total": 507904,
+  "forced_edge_shots_total": 130,
+  "completed": true,
+  "t_saved_per_k_decrement": 8276,
+  "threshold_minima_by_stage": {
+    "confirm": {
+      "0.01": 20,
+      "0.001": 22,
+      "0.0001": null,
+      "0.0015625": 20,
+      "0.0003125": null
+    },
+    "refine": {
+      "0.01": 18,
+      "0.001": null,
+      "0.0001": null,
+      "0.0015625": null,
+      "0.0003125": null
+    }
+  },
+  "exploratory_collision_fit": {
+    "model": "p(k)=1-exp(-a*2^-k)",
+    "fitted_a": 983.5056430853663,
+    "data": "pilot only; exploratory",
+    "independent_trajectory_cost_minimizing_k": {
+      "1": 22,
+      "16": 26,
+      "32": 27
+    },
+    "predicted_p_k27": 7.327661213896336e-06,
+    "limitation": "No quantum success inference, no confidence interval, and not a verified optimum"
+  },
+  "interpretation": "Each fixed circuit separately; 95% simultaneous within stage. No pooling of seeds or stages. Full algorithm success is not measured."
+}

@@ -28,13 +28,13 @@ htmlcov/
 /semantic_results/plan.json
 
 # Outputs from previous experiments
-/kickmix_results/
-/kickmix_corrected/
-/kickmix_small/
-/kickmix_small_check/
-/kickmix_report.txt
-/ecadd_results.json
-/ecadd_summary.json
+/legacy/kickmix/kickmix_results/
+/legacy/kickmix/kickmix_corrected/
+/legacy/kickmix/kickmix_small/
+/legacy/kickmix/kickmix_small_check/
+/legacy/kickmix/kickmix_report.txt
+/legacy/qualtran/ecadd_results.json
+/legacy/qualtran/ecadd_summary.json
 
 # Local settings, secrets, and editor/OS files
 .env

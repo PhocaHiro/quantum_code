@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "stage": "confirm",
+  "pairs": [
+    [
+      17,
+      2
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      21,
+      2
+    ],
+    [
+      22,
+      2
+    ]
+  ],
+  "random_shots_per_pair": 32768,
+  "forced_edge_shots_per_pair": 5,
+  "plan_sha256": "afa43505458193c7dc030e4b31ffb558c814d8aaac809407363d5eefecf0316d",
+  "predicates": {
+    "total": 2069,
+    "by_kind_and_controls": {
+      "controlled_block:257": 1,
+      "equals:256": 4,
+      "equals:512": 1,
+      "mcx:256": 6,
+      "mcx:257": 1,
+      "mcx:512": 3,
+      "mcx:768": 4,
+      "multiflag_init:257": 2048,
+      "multiflag_init:512": 1
+    }
+  },
+  "source_sha256": {
+    "semantic_ecadd.py": "9f9d01892428301f7d81c80702290272079e91bd2f9664735aeb162aa9f140a4",
+    "semantic_native.cpp": "86bedc13c1fb9abbe764e76fbff938140a48d67da546cc69c4653f3039588041",
+    "sweep_semantic_k.py": "14410f03f52bcfa2e8861da250530effb205f682ef368cb4fb583706ff68471b"
+  },
+  "reference_circuit_sha256": "39cb2d16a2d4dbeb00ccffcd07a2304cc4a233d0e115ddaa246956841cfa9963",
+  "input_distribution": "[s]G, s uniform in 0..65535; second point uniform subgroup including identity",
+  "checks": [
+    "all output registers",
+    "phase +1",
+    "all final scratch zero"
+  ],
+  "scope": "one ECAdd core, outer point QROM excluded; no full phase-estimation simulation",
+  "statistical_unit": "one fixed compiled circuit and independent input/measurement trajectories",
+  "holdout": "stage-specific salt; pilot/confirm/refine samples are not pooled",
+  "registered_jst": "2026-11-02T11:21:39.192012+09:00",
+  "environment": {
+    "python": "3.14.3",
+    "packages": {
+      "qualtran": "0.8.0.dev0",
+      "kickmix": "0.1.dev0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1"
+    }
+  }
+}

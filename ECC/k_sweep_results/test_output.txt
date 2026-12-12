@@ -1,0 +1,65 @@
+test_exact_binomial_limits_and_extreme_confidence (tests.test_k_sweep_analysis.SweepAnalysisTest.test_exact_binomial_limits_and_extreme_confidence) ... ok
+test_family_adjustment_requires_more_evidence (tests.test_k_sweep_analysis.SweepAnalysisTest.test_family_adjustment_requires_more_evidence) ... ok
+test_holdout_inputs_are_separate_for_the_same_circuit (tests.test_k_sweep_analysis.SweepAnalysisTest.test_holdout_inputs_are_separate_for_the_same_circuit) ... ok
+test_invalid_samples_do_not_produce_certificates (tests.test_k_sweep_analysis.SweepAnalysisTest.test_invalid_samples_do_not_produce_certificates) ... ok
+test_small_gate_savings_can_lose_to_retries (tests.test_k_sweep_analysis.SweepAnalysisTest.test_small_gate_savings_can_lose_to_retries) ... ok
+test_controlled_block (tests.test_semantic_ecadd.SemanticTest.test_controlled_block) ... /Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+ok
+test_failure_confidence_bound (tests.test_semantic_ecadd.SemanticTest.test_failure_confidence_bound) ... ok
+test_full_width_montgomery_exhaustive_small (tests.test_semantic_ecadd.SemanticTest.test_full_width_montgomery_exhaustive_small) ... /Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+ok
+test_full_width_montgomery_roundtrip_and_secp256k1 (tests.test_semantic_ecadd.SemanticTest.test_full_width_montgomery_roundtrip_and_secp256k1) ... /Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+/Users/gomag/quantum_code/.venv/lib/python3.14/site-packages/qualtran/_infra/composite_bloq.py:117: DeprecationWarning: Constructing a soquet via `Soquet(...)` is deprecated. User code should never construct soquets directly: please use BloqBuilder.
+  warnings.warn(
+ok
+test_multiand_pair_uses_one_hash_and_preserves_phase (tests.test_semantic_ecadd.SemanticTest.test_multiand_pair_uses_one_hash_and_preserves_phase) ... ok
+test_ordinary_toffoli_is_exact (tests.test_semantic_ecadd.SemanticTest.test_ordinary_toffoli_is_exact) ... ok
+test_preselected_k (tests.test_semantic_ecadd.SemanticTest.test_preselected_k) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 28.370s
+
+OK

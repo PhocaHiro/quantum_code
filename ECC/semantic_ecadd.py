@@ -16,7 +16,9 @@ import random
 import time
 import types
 
-from kickmix_ecadd import HERE,Planner,P256,G,ORDER,add,mul,digest
+from common import HERE,digest
+from common.curve import P256,G,ORDER,add,mul
+from common.planner import Planner
 import attrs
 import numpy as np
 from qualtran import Bloq,BloqBuilder,CtrlSpec,QBit,QMontgomeryUInt,QUInt,Register,Side,Signature
@@ -227,8 +229,10 @@ def simulate(circuit_path,meta,cases,n,p,seed):
         expected.update(x=result[0]*r%p,y=result[1]*r%p)
         actual={key:int(sim.read_within_shot(qs,shot,out=int)) for key,qs in outs.items()}
         bit_bad=actual!=expected;bad=bit_bad or bool(phase[shot]) or bool(dirty[shot])
-        for key,value in dict(fail=bad,bit_fail=bit_bad,phase_fail=bool(phase[shot]),scratch_fail=bool(dirty[shot])).items():counts[key]+=int(value)
-        g=groups.setdefault(case["label"],Counter());g["shots"]+=1;g["fail"]+=int(bad)
+        flags=dict(fail=bad,bit_fail=bit_bad,phase_fail=bool(phase[shot]),scratch_fail=bool(dirty[shot]))
+        for key,value in flags.items():counts[key]+=int(value)
+        g=groups.setdefault(case["label"],Counter());g["shots"]+=1
+        for key,value in flags.items():g[key]+=int(value)
         if bad and len(examples)<8:examples.append(dict(shot=shot,case=case,actual=actual,expected=expected,phase_fail=bool(phase[shot])))
     return dict(shots=len(cases),counts=dict(counts),groups={k:dict(v) for k,v in groups.items()},examples=examples,
         simulation_seconds=seconds,instructions=len(c),qubits=c.num_qubits,operations={str(k):v for k,v in c.operation_statistics().items()})

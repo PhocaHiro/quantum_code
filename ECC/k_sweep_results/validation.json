@@ -1,0 +1,20 @@
+{
+  "unit_tests_passed": 12,
+  "total_experiments": 26,
+  "random_shots": 507904,
+  "edge_shots": 130,
+  "all_stages_complete": true,
+  "all_histograms_match_exact": true,
+  "all_hashes_full_rank": true,
+  "all_t_counts_match_affine_formula": true,
+  "k27_seed1_matches_previous_circuit_sha": true,
+  "source_sha256": {
+    "semantic_ecadd.py": "9f9d01892428301f7d81c80702290272079e91bd2f9664735aeb162aa9f140a4",
+    "semantic_native.cpp": "86bedc13c1fb9abbe764e76fbff938140a48d67da546cc69c4653f3039588041",
+    "sweep_semantic_k.py": "14410f03f52bcfa2e8861da250530effb205f682ef368cb4fb583706ff68471b",
+    "analyze_semantic_k_sweep.py": "b8d0156bee6a891a3cf00161cbec401ac9730033fcd37bcffbc8f8c83f732a51",
+    "diagnostics/diagnose_k_sweep_failures.py": "9f52a7e2512e417a2812a05121cf84eac795d3d19cb49bba73b0503de6f23015",
+    "tests/test_k_sweep_analysis.py": "2bdfb198e68fdf65ea0fecf8fe9b8079563c14caeb8eeeb896a6c54e28cdf738",
+    "_semantic_native.cpython-314-darwin.so": "f5056b449a51975973508ae5efea01f3017b1a787a8ebe72d4678e96d0c70e73"
+  }
+}
