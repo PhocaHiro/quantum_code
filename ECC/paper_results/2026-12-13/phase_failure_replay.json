@@ -1,0 +1,40 @@
+{
+  "configuration_sha256": "1ce447eb12d89dbf4447fd960f0de1f7daf5d8454adcf58f8dedc68074c284ed",
+  "purpose": "Diagnostic only, not included in the binomial sample or candidate selection",
+  "case": {
+    "first": [
+      104576588789338167969124378256356125952990378455163289714818730111747170509277,
+      8745397076268806693584533532467757777631898404649203104075821723012226290094
+    ],
+    "second": [
+      56677142172381036565124556584808188492705691779714776266835159743008042346145,
+      23307726659092807630818382279530325480124616367664065917628010238907934346010
+    ],
+    "label": "uniform_window",
+    "selection": 50077
+  },
+  "runs": [
+    {
+      "name": "exact",
+      "measurement_seed": 103828520020917085829107673360538524417581097584753159935702126701531732707364,
+      "counts": {
+        "fail": 0,
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "simulation_seconds": 0.8409944580052979
+    },
+    {
+      "name": "k22_seed1",
+      "measurement_seed": 65318416544823606460311460618287225073146034373059491325392948725256512390561,
+      "counts": {
+        "fail": 14,
+        "bit_fail": 0,
+        "phase_fail": 14,
+        "scratch_fail": 0
+      },
+      "simulation_seconds": 0.8552957909996621
+    }
+  ]
+}

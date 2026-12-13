@@ -1,4 +1,4 @@
-"""Circuit execution helper shared by current and legacy tests."""
+"""Circuit execution helper for the current exporter tests."""
 import kickmix as km
 
 

@@ -1,0 +1,77 @@
+{
+  "configuration_sha256": "1ce447eb12d89dbf4447fd960f0de1f7daf5d8454adcf58f8dedc68074c284ed",
+  "k": 24,
+  "shard_index": 0,
+  "random_offset": 0,
+  "random_shots": 10240,
+  "input_seed": 75611616992807324181322279458047793590296670993713329928232694742029364012943,
+  "measurement_seed": 33251503908418904184809570841476980546987641667674149819313248603697796856767,
+  "sampled_cases_sha256": "dd316fde73320a6abefb8de5cc326981ea7e280408416fef18acc2ee8faee6b1",
+  "result": {
+    "shots": 10245,
+    "counts": {
+      "fail": 0,
+      "bit_fail": 0,
+      "phase_fail": 0,
+      "scratch_fail": 0
+    },
+    "groups": {
+      "left_infinity": {
+        "shots": 1,
+        "fail": 0,
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "doubling": {
+        "shots": 1,
+        "fail": 0,
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "inverse": {
+        "shots": 1,
+        "fail": 0,
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "right_infinity": {
+        "shots": 1,
+        "fail": 0,
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "both_infinity": {
+        "shots": 1,
+        "fail": 0,
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      },
+      "uniform_window": {
+        "shots": 10240,
+        "fail": 0,
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      }
+    },
+    "examples": [],
+    "simulation_seconds": 35.54808741703164,
+    "instructions": 78296797,
+    "qubits": 3853,
+    "operations": {
+      "X": 4519559,
+      "Z": 2385920,
+      "R": 8737857,
+      "HMR": 5468035,
+      "CX": 43946605,
+      "CZ": 5299075,
+      "CCX": 7939746
+    }
+  },
+  "total_seconds": 43.21116375003476
+}

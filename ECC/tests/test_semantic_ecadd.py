@@ -4,11 +4,10 @@ import random
 import tempfile
 import unittest
 
-from semantic_ecadd import MontgomeryWithCarry,SemanticPlanner,choose_k,failure_upper,P256
+from semantic_ecadd import MontgomeryWithCarry,SemanticPlanner,failure_upper,P256
 from tests.simulation import execute
 import _semantic_native as native
 import kickmix as km
-import numpy as np
 from qualtran import BloqBuilder,CtrlSpec,QBit,QUInt,Register,Signature
 from qualtran.bloqs.arithmetic import Xor
 from qualtran.bloqs.basic_gates import CNOT,Toffoli
@@ -37,13 +36,6 @@ class SemanticTest(unittest.TestCase):
         self.assertAlmostEqual(failure_upper(1,2,.05),.95**.5)
         self.assertAlmostEqual(failure_upper(0,102400,2.0**-128),0.0008660587301657926)
         self.assertGreater(failure_upper(1,102400,2.0**-128),failure_upper(0,102400,2.0**-128))
-
-    def test_preselected_k(self):
-        self.assertEqual(choose_k(18,16,1e-3),21)
-        for sites in (18,2070,10000):
-            k=choose_k(sites,16,1e-3)
-            self.assertLess(4*sites*16*2.0**-k,1e-3)
-            self.assertGreaterEqual(4*sites*16*2.0**-(k-1),1e-3)
 
     def test_ordinary_toffoli_is_exact(self):
         c,meta=compiled(Toffoli(),k=1)

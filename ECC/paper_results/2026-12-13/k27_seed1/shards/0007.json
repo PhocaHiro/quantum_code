@@ -1,0 +1,42 @@
+{
+  "configuration_sha256": "1ce447eb12d89dbf4447fd960f0de1f7daf5d8454adcf58f8dedc68074c284ed",
+  "k": 27,
+  "shard_index": 7,
+  "random_offset": 71680,
+  "random_shots": 10240,
+  "input_seed": 105199948325766975415124029114564998280030129026441647472874008120414068401486,
+  "measurement_seed": 101139236076636879111427848064767392097680675289295541520493352066453912431364,
+  "sampled_cases_sha256": "ee7c047043e64f6bc326b907ff8d82ba3dc3ed8d8c09c29df82e5c503430a7ae",
+  "result": {
+    "shots": 10240,
+    "counts": {
+      "fail": 0,
+      "bit_fail": 0,
+      "phase_fail": 0,
+      "scratch_fail": 0
+    },
+    "groups": {
+      "uniform_window": {
+        "shots": 10240,
+        "fail": 0,
+        "bit_fail": 0,
+        "phase_fail": 0,
+        "scratch_fail": 0
+      }
+    },
+    "examples": [],
+    "simulation_seconds": 34.92304000002332,
+    "instructions": 79781803,
+    "qubits": 3853,
+    "operations": {
+      "X": 4531973,
+      "Z": 2385920,
+      "R": 8744184,
+      "HMR": 5474242,
+      "CX": 45394249,
+      "CZ": 5305282,
+      "CCX": 7945953
+    }
+  },
+  "total_seconds": 41.010439292062074
+}

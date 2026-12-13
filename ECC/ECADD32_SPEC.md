@@ -137,9 +137,11 @@ T数は従来の `clean-target AND=4T, general CCX=7T, 測定によるAND後始�
 | `common/curve.py` | 曲線定数・古典参照。内部Noneと回路(0,0)の相互変換を維持 |
 | `common/planner.py` | Qualtran回路分解・QROM処理の参考 |
 | `tests/`、`diagnostics/` | 現行算術・位相・反例の回帰確認 |
-| `reports/semantic_report.txt`、`reports/k_sweep_report.txt` | 旧結果、保証の限界、実行条件の参照 |
+| `reports/paper_ecadd_report.md`、`reports/k_sweep_report.txt` | 1回側の実回路検証結果、保証の限界、実行条件の参照 |
 
-新しい入口例は `ecadd32.py`、保存先例は `ecadd32_results/`、レポート例は `reports/ecadd32_report.md`。名前は実装時に決めてよい。これらは未作成で、現時点で実行できる新コマンドはない。既存の `--windows 32` は誤差予算の係数を変えるだけなので、32回実行の代用にしない。
+新しい入口例は `ecadd32.py`、保存先例は `ecadd32_results/`、レポート例は `reports/ecadd32_report.md`。名前は実装時に決めてよい。これらは未作成で、現時点で32回を実行できる新コマンドはない。
+
+2026-12-13のコード整理で、上記の旧 `--windows` CLIと理論予算からkを選ぶ関数は削除した。`semantic_ecadd.py` は回路展開・検証のライブラリとして残し、現行CLIは `paper_ecadd.py` に統一した。新しい実験の `prepare` は必要なplan・未転送の回路バイナリを生成する。完了した1回実験のソース原本は結果フォルダの `execution_sources.json` で保持し、事前登録のハッシュを変更せず再集計する。
 
 保存するconfiguration/manifest：仕様バージョン、R0、Qとテスト鍵生成規約、スカラーの範囲、全窓基点と順序、k、全段seed列、lookup方式、Montgomery規約、補正一覧、全回路片と接続のSHA256、ソース・依存バージョン、CPU/OS/コンパイラ、N・delta・補正方法、stageとshard計画。
 
@@ -242,4 +244,6 @@ Francis P. Papa, *Validation of Quantum Elliptic Curve Point Addition Circuits*,
 - [Qualtran PR #1489：Fix bugs in ECAdd bloq](https://github.com/quantumlib/Qualtran/pull/1489)：上記に対応するマージ済み修正。
 - [SEC 2 v2、Section 2.1 / 2.4.1](https://www.secg.org/sec2-v2.pdf#page=13)：群位数・cofactorの定義とsecp256k1のh=1。
 - [検討対象commitのECAddソース](https://github.com/quantumlib/Qualtran/blob/638777fac4379bc62e2a1e4a52cf1a1753895d48/qualtran/bloqs/cryptography/ecc/ec_add.py)、[Kaliski逆元ソース](https://github.com/quantumlib/Qualtran/blob/638777fac4379bc62e2a1e4a52cf1a1753895d48/qualtran/bloqs/mod_arithmetic/mod_division.py)：本ローカル環境で直接確認した処理。
-- ローカルの一次記録：`semantic_results/summary.json`、`exact.json`、`k27_seed1.json`、`reference_counterexample.json`、`k_sweep_results/`。
+- ローカルの一次記録：`paper_results/2026-12-13/`、`semantic_results/exact.json`、`k27_seed1.json`、`reference_counterexample.json`、`k_sweep_results/`。
+
+2026-12-13の整理で、理論予算版の旧集計 `semantic_results/summary.json` と `reports/semantic_report.txt`、不要な補助seed結果は削除した。本仕様中の従来値は比較条件を説明する歴史的な記録であり、現行の採用基準ではない。現行1回側の結果は `reports/paper_ecadd_report.md` を参照する。再利用する厳密版・k27/seed1のメタデータ／回路、共通plan、算術反例は保持する。

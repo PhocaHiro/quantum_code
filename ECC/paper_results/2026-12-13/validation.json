@@ -1,0 +1,14 @@
+{
+  "configuration_sha256": "1ce447eb12d89dbf4447fd960f0de1f7daf5d8454adcf58f8dedc68074c284ed",
+  "all_six_runs_complete": true,
+  "random_shots": 614400,
+  "forced_edge_shots": 30,
+  "shards": 60,
+  "all_120_rng_seeds_distinct": true,
+  "all_sources_unchanged": true,
+  "all_manifests_unchanged": true,
+  "all_hashes_full_rank": true,
+  "independent_binomial_implementation_agrees": true,
+  "seven_protocol_and_statistics_tests_passed": true,
+  "diagnostic_replays_excluded": true
+}

@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "experiment": "paper_ecadd_whole_core_v1",
+  "registered_jst": "2026-12-13T10:43:11.838352+09:00",
+  "circuits": [
+    {
+      "k": 0,
+      "name": "exact",
+      "circuit_sha256": "39cb2d16a2d4dbeb00ccffcd07a2304cc4a233d0e115ddaa246956841cfa9963",
+      "manifest_sha256": "9df166d57ea130dd54cd2cf22758dcf2c54a9043733ed491cdf4b110afc6ef44"
+    },
+    {
+      "k": 22,
+      "name": "k22_seed1",
+      "circuit_sha256": "b0a93068fe1731f3497ce3c0bb24ec728e1a3efc6bcb10caf67c3db45b1b3b4d",
+      "manifest_sha256": "46f4e2d6ac15e92db855a9b582c48c840c1a320b5dd1d0731065bace365d8677"
+    },
+    {
+      "k": 24,
+      "name": "k24_seed1",
+      "circuit_sha256": "ca54deedaa8b552a7a46564b8d0f3ff410a72317b9801d9c60116fcdf790d7a3",
+      "manifest_sha256": "2997255c5aa769ccb2054f8ff67ede5e1ef660f9ca9781393886254964e2d4d0"
+    },
+    {
+      "k": 25,
+      "name": "k25_seed1",
+      "circuit_sha256": "9ed645986b7864c190adbb2e873ff0094dba0c7811f7b739eb1fcdc6e9a26921",
+      "manifest_sha256": "6798d28b6ad0a4576991e68cb76d417342adc9126e50db04968b5e2e148a1099"
+    },
+    {
+      "k": 26,
+      "name": "k26_seed1",
+      "circuit_sha256": "8e61dff4727584f3bcf310584e1f48013cb050c85c2eb1e1f0355a703a24297f",
+      "manifest_sha256": "69ecd9bf1f7e94b7aeb8d3777591ddb3607e454bef2ec73dcd63e2c8de81301f"
+    },
+    {
+      "k": 27,
+      "name": "k27_seed1",
+      "circuit_sha256": "c579b5f9e8575ba75b22e256b61936f66af10926b756af597ecc77ccaa05089c",
+      "manifest_sha256": "488fad9dcc2f61d4616e1724787b9762d831ca4eafa208def30f7d8503dcb4a2"
+    }
+  ],
+  "random_shots": 102400,
+  "batch_size": 10240,
+  "forced_edge_shots": 5,
+  "family_size": 6,
+  "family_delta": 2.938735877055719e-39,
+  "per_circuit_delta": 4.897893128426198e-40,
+  "target_failure_rate": 0.001,
+  "sampling_nonce": "ffb7eba0c6b577a74fa3c0493d9d896be93a31af2aebc75390d2638aa026a11c",
+  "input_distribution": "s uniform 0..65535, first=[s]G; second uniform subgroup including O",
+  "checks": [
+    "all output and preserved registers",
+    "phase +1",
+    "all final scratch zero"
+  ],
+  "scope": "One complete ECAdd core gate stream; outer point lookup/unlookup excluded",
+  "circuit_policy": "Same adapted arithmetic as historical experiments; known Step1 defect retained and disclosed",
+  "approximation": "Only >=256-control predicates; ordinary Toffolis exact; inverse zero tests retained",
+  "selection": "Lowest CCX count among registered approximate circuits passing the family upper bound and five edge tests",
+  "statistics": "Independent whole-circuit trajectories; Bonferroni across six fixed circuits; no pooling with historical data",
+  "input_and_measurement_rng": "Separate SHA256-derived seeds for each fixed circuit and disjoint shard",
+  "stopping_rule": "Fixed N per circuit; no optional extension or replacement after outcomes",
+  "source_sha256": {
+    "paper_ecadd.py": "f1d824e01de39ceaf6586e5b669317e8db81843a916e29b5ba946ce9ce534234",
+    "semantic_ecadd.py": "9f9d01892428301f7d81c80702290272079e91bd2f9664735aeb162aa9f140a4",
+    "native/semantic_native.cpp": "86bedc13c1fb9abbe764e76fbff938140a48d67da546cc69c4653f3039588041",
+    "common/curve.py": "b35ff9ac3d081a47ea742a10173fa0540331e1578bffa8eddfc0c31a74975d57",
+    "common/planner.py": "14dabb9c5daea62026e958e29a883557119000bcdea90306d373aa8a1aa826b4",
+    "analysis/analyze_semantic_k_sweep.py": "7a9c169677a3c89ca1d107458634d014161754ad53a89033bc8c79ce3148961c",
+    "sweep_semantic_k.py": "dec57de4a6a634800140412856740b617a5d7048f29b05a79f794856478e3434"
+  },
+  "native_binary_sha256": "f5056b449a51975973508ae5efea01f3017b1a787a8ebe72d4678e96d0c70e73",
+  "plan_sha256": "afa43505458193c7dc030e4b31ffb558c814d8aaac809407363d5eefecf0316d",
+  "predicates": {
+    "total": 2069,
+    "by_kind_and_controls": {
+      "controlled_block:257": 1,
+      "equals:256": 4,
+      "equals:512": 1,
+      "mcx:256": 6,
+      "mcx:257": 1,
+      "mcx:512": 3,
+      "mcx:768": 4,
+      "multiflag_init:257": 2048,
+      "multiflag_init:512": 1
+    }
+  },
+  "environment": {
+    "python": "3.14.3",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "packages": {
+      "qualtran": "0.8.0.dev0",
+      "kickmix": "0.1.dev0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1"
+    }
+  }
+}
