@@ -38,3 +38,7 @@ htmlcov/
 *.swp
 *.swo
 *~
+
+# New experiment output directories
+/ecadd32_results/
+/ecadd32_inverse_results/

@@ -1,0 +1,190 @@
+Family registered: k=[22, 24, 25, 26, 27], N=102400 each, alpha=5.87747175411e-40, SHA=d57201acabf85a90b247f99d0917fed720123fe44707d3712866eaa5bc10422d
+Registered baseline: 102400 random trajectories per circuit
+2026-12-14T12:22:29.219045+00:00 running 180 groups on 30 workers, RAM budget 179.9 GiB, streaming_only=False
+k= 0 shards [29] saved in 172.2s; random N=2,176/102,400
+k= 0 shards [26] saved in 266.5s; random N=5,632/102,400
+k= 0 shards [6] saved in 266.6s; random N=9,088/102,400
+k= 0 shards [19] saved in 266.6s; random N=12,544/102,400
+k= 0 shards [15] saved in 266.8s; random N=16,000/102,400
+k= 0 shards [1] saved in 266.9s; random N=19,456/102,400
+k= 0 shards [14] saved in 266.8s; random N=22,912/102,400
+k= 0 shards [13] saved in 266.9s; random N=26,368/102,400
+k= 0 shards [12] saved in 266.9s; random N=29,824/102,400
+k= 0 shards [2] saved in 267.0s; random N=33,280/102,400
+k= 0 shards [18] saved in 266.9s; random N=36,736/102,400
+k= 0 shards [8] saved in 267.0s; random N=40,192/102,400
+k= 0 shards [5] saved in 267.0s; random N=43,648/102,400
+k= 0 shards [10] saved in 267.0s; random N=47,104/102,400
+k= 0 shards [4] saved in 267.0s; random N=50,560/102,400
+k= 0 shards [11] saved in 267.0s; random N=54,016/102,400
+k= 0 shards [3] saved in 267.0s; random N=57,472/102,400
+k= 0 shards [22] saved in 266.9s; random N=60,928/102,400
+k= 0 shards [24] saved in 266.9s; random N=64,384/102,400
+k= 0 shards [7] saved in 267.1s; random N=67,840/102,400
+k= 0 shards [9] saved in 267.1s; random N=71,296/102,400
+k= 0 shards [21] saved in 267.0s; random N=74,752/102,400
+k= 0 shards [20] saved in 267.0s; random N=78,208/102,400
+k= 0 shards [25] saved in 267.0s; random N=81,664/102,400
+k= 0 shards [17] saved in 267.1s; random N=85,120/102,400
+k= 0 shards [28] saved in 267.0s; random N=88,576/102,400
+k= 0 shards [23] saved in 267.1s; random N=92,032/102,400
+k= 0 shards [16] saved in 267.1s; random N=95,488/102,400
+k= 0 shards [27] saved in 267.1s; random N=98,944/102,400
+k= 0 shards [-1, 0] saved in 285.5s; random N=102,400/102,400
+k=22 shards [29] saved in 185.3s; random N=2,176/102,400
+k=22 shards [-1, 0] saved in 304.5s; random N=5,632/102,400
+k=22 shards [1] saved in 284.7s; random N=9,088/102,400
+k=22 shards [3] saved in 284.6s; random N=12,544/102,400
+k=22 shards [2] saved in 284.8s; random N=16,000/102,400
+k=22 shards [10] saved in 284.7s; random N=19,456/102,400
+k=22 shards [17] saved in 284.9s; random N=22,912/102,400
+k=22 shards [7] saved in 285.1s; random N=26,368/102,400
+k=22 shards [5] saved in 285.2s; random N=29,824/102,400
+k=22 shards [16] saved in 285.1s; random N=33,280/102,400
+k=22 shards [6] saved in 285.3s; random N=36,736/102,400
+k=22 shards [8] saved in 285.2s; random N=40,192/102,400
+k=22 shards [15] saved in 285.2s; random N=43,648/102,400
+k=22 shards [4] saved in 285.4s; random N=47,104/102,400
+k=22 shards [12] saved in 285.3s; random N=50,560/102,400
+k=22 shards [13] saved in 285.3s; random N=54,016/102,400
+k=22 shards [25] saved in 285.2s; random N=57,472/102,400
+k=22 shards [9] saved in 285.5s; random N=60,928/102,400
+k=22 shards [27] saved in 285.3s; random N=64,384/102,400
+k=22 shards [19] saved in 285.4s; random N=67,840/102,400
+k=22 shards [18] saved in 285.4s; random N=71,296/102,400
+k=22 shards [20] saved in 285.5s; random N=74,752/102,400
+k=22 shards [22] saved in 285.4s; random N=78,208/102,400
+k=22 shards [11] saved in 285.6s; random N=81,664/102,400
+k=22 shards [14] saved in 285.6s; random N=85,120/102,400
+k=22 shards [23] saved in 285.5s; random N=88,576/102,400
+k=22 shards [24] saved in 285.5s; random N=92,032/102,400
+k=22 shards [21] saved in 285.6s; random N=95,488/102,400
+k=22 shards [28] saved in 285.5s; random N=98,944/102,400
+k=22 shards [26] saved in 285.6s; random N=102,400/102,400
+k=24 shards [29] saved in 186.3s; random N=2,176/102,400
+k=24 shards [1] saved in 286.8s; random N=5,632/102,400
+k=24 shards [-1, 0] saved in 306.3s; random N=9,088/102,400
+k=24 shards [2] saved in 286.4s; random N=12,544/102,400
+k=24 shards [4] saved in 286.4s; random N=16,000/102,400
+k=24 shards [3] saved in 286.6s; random N=19,456/102,400
+k=24 shards [5] saved in 286.3s; random N=22,912/102,400
+k=24 shards [6] saved in 286.6s; random N=26,368/102,400
+k=24 shards [11] saved in 286.6s; random N=29,824/102,400
+k=24 shards [7] saved in 286.8s; random N=33,280/102,400
+k=24 shards [8] saved in 286.8s; random N=36,736/102,400
+k=24 shards [9] saved in 286.8s; random N=40,192/102,400
+k=24 shards [10] saved in 286.8s; random N=43,648/102,400
+k=24 shards [14] saved in 286.7s; random N=47,104/102,400
+k=24 shards [12] saved in 286.8s; random N=50,560/102,400
+k=24 shards [18] saved in 286.6s; random N=54,016/102,400
+k=24 shards [13] saved in 286.8s; random N=57,472/102,400
+k=24 shards [17] saved in 286.7s; random N=60,928/102,400
+k=24 shards [16] saved in 286.8s; random N=64,384/102,400
+k=24 shards [20] saved in 286.8s; random N=67,840/102,400
+k=24 shards [15] saved in 287.0s; random N=71,296/102,400
+k=24 shards [21] saved in 286.8s; random N=74,752/102,400
+k=24 shards [22] saved in 286.8s; random N=78,208/102,400
+k=24 shards [19] saved in 286.9s; random N=81,664/102,400
+k=24 shards [23] saved in 286.9s; random N=85,120/102,400
+k=24 shards [25] saved in 286.9s; random N=88,576/102,400
+k=24 shards [24] saved in 286.9s; random N=92,032/102,400
+k=24 shards [26] saved in 286.9s; random N=95,488/102,400
+k=24 shards [27] saved in 286.9s; random N=98,944/102,400
+k=24 shards [28] saved in 286.9s; random N=102,400/102,400
+k=25 shards [29] saved in 186.8s; random N=2,176/102,400
+k=25 shards [-1, 0] saved in 307.2s; random N=5,632/102,400
+k=25 shards [1] saved in 287.4s; random N=9,088/102,400
+k=25 shards [2] saved in 287.6s; random N=12,544/102,400
+k=25 shards [3] saved in 287.0s; random N=16,000/102,400
+k=25 shards [6] saved in 287.0s; random N=19,456/102,400
+k=25 shards [4] saved in 287.2s; random N=22,912/102,400
+k=25 shards [5] saved in 287.2s; random N=26,368/102,400
+k=25 shards [7] saved in 287.3s; random N=29,824/102,400
+k=25 shards [11] saved in 287.5s; random N=33,280/102,400
+k=25 shards [8] saved in 287.6s; random N=36,736/102,400
+k=25 shards [9] saved in 287.6s; random N=40,192/102,400
+k=25 shards [10] saved in 287.6s; random N=43,648/102,400
+k=25 shards [12] saved in 287.5s; random N=47,104/102,400
+k=25 shards [13] saved in 287.5s; random N=50,560/102,400
+k=25 shards [15] saved in 287.5s; random N=54,016/102,400
+k=25 shards [16] saved in 287.6s; random N=57,472/102,400
+k=25 shards [14] saved in 287.7s; random N=60,928/102,400
+k=25 shards [17] saved in 287.6s; random N=64,384/102,400
+k=25 shards [19] saved in 287.5s; random N=67,840/102,400
+k=25 shards [22] saved in 287.5s; random N=71,296/102,400
+k=25 shards [21] saved in 287.5s; random N=74,752/102,400
+k=25 shards [18] saved in 287.7s; random N=78,208/102,400
+k=25 shards [23] saved in 287.5s; random N=81,664/102,400
+k=25 shards [20] saved in 287.7s; random N=85,120/102,400
+k=25 shards [24] saved in 287.6s; random N=88,576/102,400
+k=25 shards [27] saved in 287.5s; random N=92,032/102,400
+k=25 shards [25] saved in 287.6s; random N=95,488/102,400
+k=25 shards [28] saved in 287.6s; random N=98,944/102,400
+k=25 shards [26] saved in 287.7s; random N=102,400/102,400
+k=26 shards [29] saved in 187.3s; random N=2,176/102,400
+k=26 shards [-1, 0] saved in 307.9s; random N=5,632/102,400
+k=26 shards [1] saved in 288.3s; random N=9,088/102,400
+k=26 shards [2] saved in 288.2s; random N=12,544/102,400
+k=26 shards [3] saved in 288.4s; random N=16,000/102,400
+k=26 shards [4] saved in 287.9s; random N=19,456/102,400
+k=26 shards [6] saved in 287.7s; random N=22,912/102,400
+k=26 shards [5] saved in 287.8s; random N=26,368/102,400
+k=26 shards [7] saved in 287.8s; random N=29,824/102,400
+k=26 shards [8] saved in 288.1s; random N=33,280/102,400
+k=26 shards [9] saved in 288.1s; random N=36,736/102,400
+k=26 shards [14] saved in 288.2s; random N=40,192/102,400
+k=26 shards [15] saved in 288.2s; random N=43,648/102,400
+k=26 shards [10] saved in 288.3s; random N=47,104/102,400
+k=26 shards [13] saved in 288.3s; random N=50,560/102,400
+k=26 shards [12] saved in 288.4s; random N=54,016/102,400
+k=26 shards [11] saved in 288.4s; random N=57,472/102,400
+k=26 shards [16] saved in 288.4s; random N=60,928/102,400
+k=26 shards [19] saved in 288.3s; random N=64,384/102,400
+k=26 shards [20] saved in 288.3s; random N=67,840/102,400
+k=26 shards [18] saved in 288.4s; random N=71,296/102,400
+k=26 shards [21] saved in 288.3s; random N=74,752/102,400
+k=26 shards [23] saved in 288.3s; random N=78,208/102,400
+k=26 shards [17] saved in 288.6s; random N=81,664/102,400
+k=26 shards [26] saved in 288.3s; random N=85,120/102,400
+k=26 shards [24] saved in 288.4s; random N=88,576/102,400
+k=26 shards [22] saved in 288.5s; random N=92,032/102,400
+k=26 shards [27] saved in 288.4s; random N=95,488/102,400
+k=26 shards [25] saved in 288.5s; random N=98,944/102,400
+k=26 shards [28] saved in 288.4s; random N=102,400/102,400
+k=27 shards [29] saved in 188.1s; random N=2,176/102,400
+k=27 shards [-1, 0] saved in 308.6s; random N=5,632/102,400
+k=27 shards [1] saved in 289.0s; random N=9,088/102,400
+k=27 shards [2] saved in 289.0s; random N=12,544/102,400
+k=27 shards [3] saved in 288.8s; random N=16,000/102,400
+k=27 shards [4] saved in 288.7s; random N=19,456/102,400
+k=27 shards [6] saved in 287.0s; random N=22,912/102,400
+k=27 shards [5] saved in 287.1s; random N=26,368/102,400
+k=27 shards [8] saved in 287.0s; random N=29,824/102,400
+k=27 shards [7] saved in 287.1s; random N=33,280/102,400
+k=27 shards [9] saved in 287.3s; random N=36,736/102,400
+k=27 shards [10] saved in 287.3s; random N=40,192/102,400
+k=27 shards [12] saved in 287.3s; random N=43,648/102,400
+k=27 shards [11] saved in 287.4s; random N=47,104/102,400
+k=27 shards [13] saved in 287.4s; random N=50,560/102,400
+k=27 shards [15] saved in 287.4s; random N=54,016/102,400
+k=27 shards [14] saved in 287.5s; random N=57,472/102,400
+k=27 shards [16] saved in 287.5s; random N=60,928/102,400
+k=27 shards [18] saved in 287.3s; random N=64,384/102,400
+k=27 shards [17] saved in 287.4s; random N=67,840/102,400
+k=27 shards [20] saved in 287.4s; random N=71,296/102,400
+k=27 shards [19] saved in 287.4s; random N=74,752/102,400
+k=27 shards [21] saved in 287.4s; random N=78,208/102,400
+k=27 shards [23] saved in 287.3s; random N=81,664/102,400
+k=27 shards [22] saved in 287.5s; random N=85,120/102,400
+k=27 shards [25] saved in 287.4s; random N=88,576/102,400
+k=27 shards [24] saved in 287.4s; random N=92,032/102,400
+k=27 shards [27] saved in 287.3s; random N=95,488/102,400
+k=27 shards [26] saved in 287.5s; random N=98,944/102,400
+k=27 shards [28] saved in 287.4s; random N=102,400/102,400
+Finished all registered jobs in 28.5 min
+k=0 N=102400/102400 f=0 upper=None pass=None
+k=22 N=102400/102400 f=556 upper=0.009045589298943262 pass=False
+k=24 N=102400/102400 f=143 upper=0.0035513914050944364 pass=False
+k=25 N=102400/102400 f=70 upper=0.0023948283936525787 pass=False
+k=26 N=102400/102400 f=24 upper=0.0015329206772021877 pass=False
+k=27 N=102400/102400 f=19 upper=0.0014228722765713892 pass=False

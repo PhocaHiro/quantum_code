@@ -127,3 +127,52 @@ Montgomery乗算の内部キャリー・還元符号等を補正したECAdd本�
 許容する局所失敗率に加え、16回・32回の反復利用と再実行を含むT数を比較しています。
 kickmixの軌道失敗率から位相推定全体の成功率を直接計算することはできず、レポート中の独立軌道モデルは比較用です。
 通常の2制御Toffoliを厳密に保つという置換範囲は前回と同じです。
+
+## 無限遠点からの32段検証
+
+`ecadd32.py` は16ビット窓をG側16段、固定Q側16段の順に実行します。
+各段の点lookupと、その逆演算を実ゲートで実行します。初期点は無限遠点です。
+反点フラグを有限点のx座標一致とy座標反転の両方で制御し、Step 6でフラグを消去します。
+進行中の軌道は同じkickmix Simulatorに保持されます。古典参照で求めた中間点は診断に使います。
+
+```sh
+# ECC/ で既存の依存環境を利用
+../.venv/bin/python native/build_semantic_native.py
+
+# 従来の主要グリッド 0,22,24,25,26,27。--k を繰り返して絞り込める
+../.venv/bin/python ecadd32.py prepare ecadd32_results
+../.venv/bin/python ecadd32.py register ecadd32_results --stage pilot
+../.venv/bin/python ecadd32.py run ecadd32_results --stage pilot
+../.venv/bin/python ecadd32.py report ecadd32_results --stage pilot
+
+# pilot報告を確認し、選んだkを1個固定する。ここでは例として25
+../.venv/bin/python ecadd32.py register ecadd32_results --stage confirm --k 25
+../.venv/bin/python ecadd32.py run ecadd32_results --stage confirm
+../.venv/bin/python ecadd32.py report ecadd32_results --stage confirm
+```
+
+厳密版を同じ標本数で検証するときは `--stage baseline` を使います。短時間の動作確認には
+`--stage smoke --k 0 --shots 16` で登録し、同じstageの `run` と `report` を実行します。
+本確認は固定した単一回路に対する独立102,400軌道で、片側Clopper–Pearson上限0.1%が
+統計上の採用基準です。予備試験の既定は8,192軌道と候補数補正付き95%上限です。
+強制診断は別途記録されます。本確認の登録後に別候補を採用する場合は、全試験の
+誤認定予算を事前に配分した別計画が必要です。
+
+`prepare` と `run` は論理コア数と利用可能メモリから並列度を決めます。明示設定は
+`--workers` と `--memory-gib` です。`run` はワーカーごとに複数の標本shardで回路を共用し、
+`--shards-per-worker` で同時に保持するバッチ数を制限できます。旧環境での実行例は
+`run ecadd32_results --stage confirm --workers 1 --low-memory --shards-per-worker 1` です。
+中断後に同じ `run` を再実行すると、登録・回路・標本区間が一致する保存済みshardを再利用します。
+異なる環境へ移す場合は、依存パッケージのバージョンとkickmixの固定コミットをそろえます。
+回路バイナリ用の空き容量も確保してください。32段の外側lookupバイナリだけで約7 GiBです。
+
+### Kaliski逆元の独立検証
+
+```sh
+../.venv/bin/python ecadd32_inverse.py ecadd32_inverse_results
+```
+
+従来の厳密逆元と固定反復版について、値・位相・一時作業ビットと、compute・利用・adjoint後の
+入力復元を確認し、CCX数・T数・量子ビット数を保存します。入力0は最初に1回判定します。
+固定反復版を32段にも適用する場合は、別フォルダで `prepare --fixed-inverse` を指定し、
+`k=0` の `smoke` または `baseline` で検証できます。

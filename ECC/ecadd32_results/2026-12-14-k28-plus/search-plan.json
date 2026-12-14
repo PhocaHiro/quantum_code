@@ -1,0 +1,16 @@
+{
+  "design": "ascending fixed-N candidate search",
+  "family_delta": 2.938735877055719e-39,
+  "first_k": 28,
+  "forced_diagnostics": "Separately reported and excluded from the upper bound",
+  "per_candidate_delta": "family_delta / ((k-27)*(k-26))",
+  "preparation_sha256": "0c9cf33aa2244d84a84c35b1cc81689ffa26242f40406171c990e6ac58a08a44",
+  "previous_family_delta": 2.938735877055719e-39,
+  "previous_results_sha256": "ae2d41a4807878407e3fefc76bb85912d11c5e18be371d36b51fd4a8f592a60c",
+  "random_trajectories": 102400,
+  "schema": 1,
+  "seed_derivation": "Fresh candidate nonce after the 32-stage circuit is frozen; distinct domains for input and measurement",
+  "shard_size": 3456,
+  "stopping_rule": "Stop at the first complete candidate whose one-sided Clopper-Pearson upper bound is at most target",
+  "target": 0.001
+}

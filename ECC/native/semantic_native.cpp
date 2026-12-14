@@ -13,7 +13,7 @@
 namespace py=pybind11;
 using V=std::vector<uint32_t>;
 struct Call {size_t child; V args, outs;};
-struct Program {std::string name,kind; size_t nin,nout,slots; V data,outputs; std::vector<Call> calls;};
+struct Program {std::string name,kind; size_t nin,nout,slots; int hash_scope=0; V data,outputs; std::vector<Call> calls;};
 struct Pool {
     V available; uint32_t size=0;
     uint32_t get(){if(available.empty()) return size++; auto q=available.back();available.pop_back();return q;}
@@ -23,7 +23,7 @@ struct Emitter {
     std::vector<uint8_t> ops;
     V q30,q31,q32,q20,q21,q10,bt,bc;
     Pool qp,bp;
-    uint64_t t_count=0,replaced=0,eligible=0;
+    uint64_t t_count=0,replaced=0,eligible=0,ccx_and=0,ccx_general=0,unique_hashes=0,wide_sites=0;
     std::map<size_t,uint64_t> widths,ranks;
     int k,min_controls;
     std::mt19937_64 rng;
@@ -43,7 +43,7 @@ struct Emitter {
     void release(uint32_t q){emit(0x12,{q});qp.put(q);}
     void x(uint32_t q){emit(0x11,{q});}
     void cx(uint32_t c,uint32_t t){emit(0x21,{c,t});}
-    void ccx(uint32_t a,uint32_t b,uint32_t t,bool fresh){emit(0x31,{a,b,t});t_count+=fresh?4:7;}
+    void ccx(uint32_t a,uint32_t b,uint32_t t,bool fresh){emit(0x31,{a,b,t});t_count+=fresh?4:7; if(fresh)++ccx_and;else ++ccx_general;}
     void and_del(uint32_t a,uint32_t b,uint32_t t){
         auto bit=bp.get();emit(0x50,{t},bit);emit(0xA0,{a,b},-1,bit);bp.put(bit);qp.put(t);
     }
@@ -83,10 +83,23 @@ struct Emitter {
     };
     struct StoredFlag {Flag flag; V padding;};
     std::map<uint32_t,StoredFlag> live_flags;
+    struct SavedHash {size_t width; Basis basis;};
+    std::map<int,std::vector<SavedHash>> paired_hashes;
+    int active_scope=0;
     Basis sample(size_t m){
         widths[m]++;eligible++;
-        if(k==0 || int(m)<min_controls)return {};
+        if(int(m)<min_controls)return {};
+        ++wide_sites;
+        if(k==0)return {};
         replaced++;
+        if(active_scope<0){
+            auto &saved=paired_hashes.at(-active_scope);
+            if(saved.empty() || saved.back().width!=m)throw std::runtime_error("Mismatched hash replay");
+            Basis basis=std::move(saved.back().basis);saved.pop_back();
+            ranks[basis.size()]++;
+            return basis;
+        }
+        ++unique_hashes;
         size_t words=(m+63)/64;
         Basis pivots(m);
         for(int j=0;j<k;j++){
@@ -99,6 +112,7 @@ struct Emitter {
         }
         Basis basis;for(auto &r:pivots)if(!r.empty())basis.push_back(std::move(r));
         ranks[basis.size()]++;
+        if(active_scope>0)paired_hashes.at(active_scope).push_back({m,basis});
         return basis;
     }
     void apply(const V &controls,const V &cvs,uint32_t target,bool fresh,bool phase,int cond,const Basis &basis){
@@ -168,6 +182,21 @@ struct Emitter {
     }
     V run(size_t id,const V &in){
         const auto &p=programs.at(id);
+        if(!p.hash_scope || !k)return run_body(p,in);
+        if(active_scope)throw std::runtime_error("Unexpected nested hash replay scope");
+        const int scope=p.hash_scope;
+        if(scope>0 && !paired_hashes.try_emplace(scope).second)
+            throw std::runtime_error("Unclosed hash scope");
+        active_scope=scope;
+        auto out=run_body(p,in);
+        active_scope=0;
+        if(scope<0){
+            if(!paired_hashes.at(-scope).empty())throw std::runtime_error("Unconsumed paired hashes");
+            paired_hashes.erase(-scope);
+        }
+        return out;
+    }
+    V run_body(const Program &p,const V &in){
         if(in.size()!=p.nin)throw std::runtime_error("Input size mismatch: "+p.name);
         const auto &kind=p.kind;
         if(kind=="multiflag_init"){
@@ -284,33 +313,108 @@ struct Emitter {
     }
 };
 
-py::dict expand(py::list source,size_t root,int k,uint64_t seed,int min_controls,const std::string &path,
-                py::dict input_sizes,py::dict output_sizes){
-    Emitter e(k,seed,min_controls);
+void load_programs(Emitter &e, const py::list &source){
     for(auto item:source){
         auto p=py::cast<py::dict>(item);Program v;
         v.name=py::cast<std::string>(p["name"]);v.kind=py::cast<std::string>(p["kind"]);
         v.nin=py::cast<size_t>(p["nin"]);v.nout=py::cast<size_t>(p["nout"]);v.slots=py::cast<size_t>(p["slots"]);
+        if(p.contains("hash_scope"))v.hash_scope=py::cast<int>(p["hash_scope"]);
         v.data=py::cast<V>(p["data"]);v.outputs=py::cast<V>(p["outputs"]);
         for(auto c:py::cast<py::list>(p["ops"])){auto cc=py::cast<py::list>(c);v.calls.push_back({py::cast<size_t>(cc[0]),py::cast<V>(cc[1]),py::cast<V>(cc[2])});}
         e.programs.push_back(std::move(v));
     }
+}
+
+py::dict cost(const Emitter &e){
+    py::dict r;r["instructions"]=e.ops.size();r["qubits"]=e.qp.size;r["classical_bits"]=e.bp.size;
+    r["t_count"]=e.t_count;r["ccx_and"]=e.ccx_and;r["ccx_general"]=e.ccx_general;
+    r["original_predicate_sites"]=e.eligible;r["replaced_sites"]=e.replaced;
+    r["unique_hashes"]=e.unique_hashes;r["wide_predicate_sites"]=e.wide_sites;
+    r["ccx"]=e.ccx_and+e.ccx_general;
+    r["hmr"]=std::count(e.ops.begin(),e.ops.end(),0x50);
+    r["reset"]=std::count(e.ops.begin(),e.ops.end(),0x12);
+    r["conditional_phase"]=std::count_if(e.ops.begin(),e.ops.end(),
+        [](uint8_t op){return op==0x80 || op==0x90 || op==0xA0;});
+    r["control_count_histogram"]=e.widths;r["hash_rank_histogram"]=e.ranks;
+    return r;
+}
+
+py::dict expand(py::list source,size_t root,int k,uint64_t seed,int min_controls,const std::string &path,
+                py::dict input_sizes,py::dict output_sizes,bool stable_layout=false){
+    Emitter e(k,seed,min_controls);
+    load_programs(e,source);
     V input;std::map<std::string,V> inregs,outregs,allregs;
     for(auto [name,size]:input_sizes){V qs;for(int j=0;j<py::cast<int>(size);j++){auto q=e.qp.get();qs.push_back(q);input.push_back(q);}inregs[py::cast<std::string>(name)]=qs;}
+    if(stable_layout)e.qp.size+=512; // 32 global 16-bit scalar windows
     V output;
     {
         py::gil_scoped_release release;
         output=e.run(root,input);
-        if(!e.live_flags.empty())throw std::runtime_error("Unclosed wide MultiAnd scope");
+        if(!e.live_flags.empty() || !e.paired_hashes.empty())throw std::runtime_error("Unclosed predicate scope");
+        if(stable_layout){
+            if(output.size()!=input.size())throw std::runtime_error("Stable layout requires the same input and output sizes");
+            for(size_t j=0;j<input.size();j++){
+                const auto from=output[j],to=input[j];
+                if(from==to)continue;
+                e.emit(0x22,{from,to});
+                // A later output may still live on the other side of this swap.
+                for(size_t q=j+1;q<output.size();q++)if(output[q]==to)output[q]=from;
+                output[j]=to;
+            }
+        }
     }
     size_t offset=0;
     for(auto [name,size]:output_sizes){auto n=py::cast<int>(size);outregs[py::cast<std::string>(name)]=V(output.begin()+offset,output.begin()+offset+n);offset+=n;}
     for(auto [key,qs]:inregs)allregs["input_"+key]=qs;
     for(auto [key,qs]:outregs)allregs["output_"+key]=qs;
     {py::gil_scoped_release release;e.save(path,allregs);}
-    py::dict r;r["inputs"]=inregs;r["outputs"]=outregs;r["instructions"]=e.ops.size();r["qubits"]=e.qp.size;
-    r["t_count"]=e.t_count;r["original_predicate_sites"]=e.eligible;r["replaced_sites"]=e.replaced;
-    r["control_count_histogram"]=e.widths;r["hash_rank_histogram"]=e.ranks;
+    py::dict r=cost(e);r["inputs"]=inregs;r["outputs"]=outregs;
     return r;
 }
-PYBIND11_MODULE(_semantic_native,m){m.def("expand",&expand);}
+// Exact, XOR-style QROM. Each prefix is computed once and erased by HMR
+// with its phase correction. Use the same circuit on either side of ECAdd.
+void emit_lookup(Emitter &e,const std::string &table,const V &address,const V &target,
+                 size_t depth,size_t row,uint32_t parent){
+    const auto bit=address[address.size()-1-depth];
+    for(uint32_t value=0;value<2;value++){
+        if(value==0)e.x(bit);
+        const auto flag=depth ? e.qp.get() : bit;
+        if(depth)e.ccx(parent,bit,flag,true);
+        const auto next=2*row+value;
+        if(depth+1<address.size())emit_lookup(e,table,address,target,depth+1,next,flag);
+        else{
+            const auto start=next*(target.size()/8);
+            for(size_t byte=0;byte<target.size()/8;byte++){
+                const auto data=static_cast<uint8_t>(table[start+byte]);
+                for(int i=0;i<8;i++)if(data&(128u>>i))e.cx(flag,target[8*byte+i]);
+            }
+        }
+        if(depth)e.and_del(parent,bit,flag);
+        if(value==0)e.x(bit);
+    }
+}
+
+py::dict expand_lookup(const std::string &table,const V &address,const V &target,uint32_t reserved,
+                       const std::string &path){
+    if(address.empty() || address.size()>16 || target.empty() || target.size()%8 ||
+       table.size()!=(size_t(1)<<address.size())*(target.size()/8))
+        throw std::runtime_error("Invalid point lookup geometry");
+    V wires=address;wires.insert(wires.end(),target.begin(),target.end());
+    std::sort(wires.begin(),wires.end());
+    if(wires.back()>=reserved || std::adjacent_find(wires.begin(),wires.end())!=wires.end())
+        throw std::runtime_error("Overlapping or unreserved point lookup registers");
+    Emitter e(0,0,256);e.qp.size=reserved;
+    {
+        py::gil_scoped_release release;
+        emit_lookup(e,table,address,target,0,0,0);
+        e.save(path,{{"selection",address},{"target",target}});
+    }
+    return cost(e);
+}
+
+PYBIND11_MODULE(_semantic_native,m){
+    m.def("expand",&expand,py::arg("source"),py::arg("root"),py::arg("k"),py::arg("seed"),
+          py::arg("min_controls"),py::arg("path"),py::arg("input_sizes"),py::arg("output_sizes"),
+          py::arg("stable_layout")=false);
+    m.def("expand_lookup",&expand_lookup);
+}

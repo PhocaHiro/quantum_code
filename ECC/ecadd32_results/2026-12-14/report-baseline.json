@@ -1,0 +1,1991 @@
+{
+  "delta": null,
+  "experiment": "ecadd32-gkz",
+  "q": [
+    45865120296645367137885854205316306379812451618043088792313884933869869707389,
+    62804381246431131571569728868902575924335477161744146947337840134781700881232
+  ],
+  "registration_sha256": "c11d989f18ab723c8570bb3e63150a44d3c4664455bb23b8543e39a1d4e5baa1",
+  "results": [
+    {
+      "circuit_id": "4b9ea027372630f517fccf98cb8da0a75333c5a8a85045c61d86f5343cac3f43",
+      "complete": true,
+      "cost": {
+        "classical_bits": 265,
+        "counts": "static schedule; lookup and XOR unlookup both counted",
+        "per_addition_mean": {
+          "body": {
+            "ccx": 8425649.0,
+            "ccx_and": 5794064.0,
+            "ccx_general": 2631585.0,
+            "conditional_phase": 8170384.0,
+            "hmr": 5953424.0,
+            "instructions": 68873673.0,
+            "replaced_sites": 0.0,
+            "reset": 8168592.0,
+            "t_count": 41597351.0,
+            "unique_hashes": 0.0,
+            "wide_predicate_sites": 2069.0
+          },
+          "lookup_unlookup": {
+            "ccx": 262136.0,
+            "ccx_and": 262136.0,
+            "ccx_general": 0.0,
+            "conditional_phase": 262136.0,
+            "hmr": 262136.0,
+            "instructions": 51379659.8125,
+            "replaced_sites": 0.0,
+            "reset": 0.0,
+            "t_count": 1048544.0,
+            "unique_hashes": 0.0,
+            "wide_predicate_sites": 0.0
+          },
+          "total": {
+            "ccx": 8687785.0,
+            "ccx_and": 6056200.0,
+            "ccx_general": 2631585.0,
+            "conditional_phase": 8432520.0,
+            "hmr": 6215560.0,
+            "instructions": 120253332.8125,
+            "replaced_sites": 0.0,
+            "reset": 8168592.0,
+            "t_count": 42645895.0,
+            "unique_hashes": 0.0,
+            "wide_predicate_sites": 2069.0
+          }
+        },
+        "per_stage": [
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51372862,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120246535,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51372220,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120245893,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51371646,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120245319,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51369574,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120243247,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51374942,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120248615,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51385782,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120259455,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51380398,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120254071,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51376810,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120250483,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51399556,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120273229,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51383802,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120257475,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51387366,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120261039,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51376042,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120249715,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51378332,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120252005,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51395430,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120269103,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51376142,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120249815,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51384236,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120257909,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51375454,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120249127,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51376426,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120250099,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51374218,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120247891,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51360368,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120234041,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51386574,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120260247,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51390834,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120264507,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51389116,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120262789,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51378520,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120252193,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51370068,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120243741,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51389936,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120263609,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51384712,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120258385,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51386492,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120260165,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51377710,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120251383,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51373936,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120247609,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51384128,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120257801,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          },
+          {
+            "body": {
+              "ccx": 8425649,
+              "ccx_and": 5794064,
+              "ccx_general": 2631585,
+              "conditional_phase": 8170384,
+              "hmr": 5953424,
+              "instructions": 68873673,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 41597351,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            },
+            "lookup_unlookup": {
+              "ccx": 262136,
+              "ccx_and": 262136,
+              "ccx_general": 0,
+              "conditional_phase": 262136,
+              "hmr": 262136,
+              "instructions": 51365482,
+              "replaced_sites": 0,
+              "reset": 0,
+              "t_count": 1048544,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 0
+            },
+            "total": {
+              "ccx": 8687785,
+              "ccx_and": 6056200,
+              "ccx_general": 2631585,
+              "conditional_phase": 8432520,
+              "hmr": 6215560,
+              "instructions": 120239155,
+              "replaced_sites": 0,
+              "reset": 8168592,
+              "t_count": 42645895,
+              "unique_hashes": 0,
+              "wide_predicate_sites": 2069
+            }
+          }
+        ],
+        "qubits": 4365,
+        "reduction_vs_exact": {
+          "body": {
+            "ccx": 0.0,
+            "t_count": 0.0
+          },
+          "lookup_unlookup": {
+            "ccx": 0.0,
+            "t_count": 0.0
+          },
+          "total": {
+            "ccx": 0.0,
+            "t_count": 0.0
+          }
+        },
+        "t_model": {
+          "clean_target_and": 4,
+          "general_ccx": 7,
+          "measurement_and_erase": 0
+        },
+        "totals": {
+          "body": {
+            "ccx": 269620768,
+            "ccx_and": 185410048,
+            "ccx_general": 84210720,
+            "conditional_phase": 261452288,
+            "hmr": 190509568,
+            "instructions": 2203957536,
+            "replaced_sites": 0,
+            "reset": 261394944,
+            "t_count": 1331115232,
+            "unique_hashes": 0,
+            "wide_predicate_sites": 66208
+          },
+          "lookup_unlookup": {
+            "ccx": 8388352,
+            "ccx_and": 8388352,
+            "ccx_general": 0,
+            "conditional_phase": 8388352,
+            "hmr": 8388352,
+            "instructions": 1644149114,
+            "replaced_sites": 0,
+            "reset": 0,
+            "t_count": 33553408,
+            "unique_hashes": 0,
+            "wide_predicate_sites": 0
+          },
+          "total": {
+            "ccx": 278009120,
+            "ccx_and": 193798400,
+            "ccx_general": 84210720,
+            "conditional_phase": 269840640,
+            "hmr": 198897920,
+            "instructions": 3848106650,
+            "replaced_sites": 0,
+            "reset": 261394944,
+            "t_count": 1364668640,
+            "unique_hashes": 0,
+            "wide_predicate_sites": 66208
+          }
+        }
+      },
+      "counts": {
+        "any_intermediate_fail": 0,
+        "fail": 0,
+        "phase_fail": 0,
+        "point_fail": 0,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      "examples": [],
+      "f": 0,
+      "forced": {
+        "any_intermediate_fail": 0,
+        "counts": {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        "diagnostics": {
+          "G_order": {
+            "final_fail": false,
+            "first_bad_stage": -1
+          },
+          "both_infinity": {
+            "final_fail": false,
+            "first_bad_stage": -1
+          },
+          "doubling": {
+            "final_fail": false,
+            "first_bad_stage": -1
+          },
+          "inverse": {
+            "final_fail": false,
+            "first_bad_stage": -1
+          },
+          "left_infinity": {
+            "final_fail": false,
+            "first_bad_stage": -1
+          },
+          "max_windows": {
+            "final_fail": false,
+            "first_bad_stage": -1
+          },
+          "right_infinity": {
+            "final_fail": false,
+            "first_bad_stage": -1
+          },
+          "tangent_cleanup": {
+            "final_fail": false,
+            "first_bad_stage": -1
+          },
+          "window_boundary": {
+            "final_fail": false,
+            "first_bad_stage": -1
+          }
+        },
+        "examples": [],
+        "n": 9,
+        "overlapping": {},
+        "stage_checks": [
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          },
+          {
+            "fail": 0,
+            "phase_fail": 0,
+            "point_fail": 0,
+            "scalar_fail": 0,
+            "scratch_fail": 0
+          }
+        ]
+      },
+      "k": 0,
+      "n": 102400,
+      "overlaps": {},
+      "p_hat": 0.0,
+      "p_upper": null,
+      "passed": null,
+      "peak_worker_bytes": 1567457280,
+      "shards": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "stage_checks": [
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        },
+        {
+          "fail": 0,
+          "phase_fail": 0,
+          "point_fail": 0,
+          "scalar_fail": 0,
+          "scratch_fail": 0
+        }
+      ],
+      "statistical_pass": null,
+      "summed_worker_seconds": 7931.810983542004
+    }
+  ],
+  "stage": "baseline",
+  "target": 0.001
+}

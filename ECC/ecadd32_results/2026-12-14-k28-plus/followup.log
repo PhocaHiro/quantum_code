@@ -1,0 +1,168 @@
+k=28: frozen N=102,400, delta=1.46936793853e-39, passing cutoff f<=3, SHA=a7101e28c9a110ddce0db3a5ae85509d201758715053589cf237c5c396c16c64
+k=28: running 30 groups on 30 workers, RAM budget 179.5 GiB
+k=28 shards [29] saved in 188.9s; N=2,176/102,400
+k=28 shards [3] saved in 289.6s; N=5,632/102,400
+k=28 shards [4] saved in 289.8s; N=9,088/102,400
+k=28 shards [5] saved in 289.9s; N=12,544/102,400
+k=28 shards [1] saved in 289.9s; N=16,000/102,400
+k=28 shards [6] saved in 290.0s; N=19,456/102,400
+k=28 shards [8] saved in 290.1s; N=22,912/102,400
+k=28 shards [13] saved in 290.0s; N=26,368/102,400
+k=28 shards [7] saved in 290.1s; N=29,824/102,400
+k=28 shards [11] saved in 290.1s; N=33,280/102,400
+k=28 shards [24] saved in 290.1s; N=36,736/102,400
+k=28 shards [10] saved in 290.2s; N=40,192/102,400
+k=28 shards [14] saved in 290.2s; N=43,648/102,400
+k=28 shards [19] saved in 290.2s; N=47,104/102,400
+k=28 shards [9] saved in 290.3s; N=50,560/102,400
+k=28 shards [2] saved in 290.4s; N=54,016/102,400
+k=28 shards [28] saved in 290.4s; N=57,472/102,400
+k=28 shards [25] saved in 290.4s; N=60,928/102,400
+k=28 shards [27] saved in 290.4s; N=64,384/102,400
+k=28 shards [12] saved in 290.5s; N=67,840/102,400
+k=28 shards [21] saved in 290.5s; N=71,296/102,400
+k=28 shards [20] saved in 290.5s; N=74,752/102,400
+k=28 shards [26] saved in 290.5s; N=78,208/102,400
+k=28 shards [23] saved in 290.5s; N=81,664/102,400
+k=28 shards [22] saved in 290.5s; N=85,120/102,400
+k=28 shards [18] saved in 290.6s; N=88,576/102,400
+k=28 shards [16] saved in 290.6s; N=92,032/102,400
+k=28 shards [17] saved in 290.6s; N=95,488/102,400
+k=28 shards [15] saved in 290.7s; N=98,944/102,400
+k=28 shards [-1, 0] saved in 305.6s; N=102,400/102,400
+k=28 N=102400/102400 f=8 upper=0.0011417498542280026 pass=False
+Prepare using up to 30 workers, memory budget 192703797657
+ECAdd k29-00 ready
+ECAdd k29-03 ready
+ECAdd k29-07 ready
+ECAdd k29-08 ready
+ECAdd k29-13 ready
+ECAdd k29-12 ready
+ECAdd k29-06 ready
+ECAdd k29-16 ready
+ECAdd k29-11 ready
+ECAdd k29-17 ready
+ECAdd k29-10 ready
+ECAdd k29-18 ready
+ECAdd k29-22 ready
+ECAdd k29-01 ready
+ECAdd k29-24 ready
+ECAdd k29-27 ready
+ECAdd k29-15 ready
+ECAdd k29-14 ready
+ECAdd k29-28 ready
+ECAdd k29-05 ready
+ECAdd k29-02 ready
+ECAdd k29-21 ready
+ECAdd k29-19 ready
+ECAdd k29-29 ready
+ECAdd k29-09 ready
+ECAdd k29-25 ready
+ECAdd k29-04 ready
+ECAdd k29-23 ready
+ECAdd k29-26 ready
+ECAdd k29-20 ready
+ECAdd k29-30 ready
+ECAdd k29-31 ready
+k=29 frozen as b7fab12f1ba49533649050463e919df095000ec0b52086c4170e0828407c1b88
+k=29: frozen N=102,400, delta=4.89789312843e-40, passing cutoff f<=2, SHA=5e8afc8b7c00c8b2167005f7e051d8ef648c3f609708b8ae58439282193f290d
+k=29: running 30 groups on 30 workers, RAM budget 178.8 GiB
+k=29 shards [29] saved in 189.4s; N=2,176/102,400
+k=29 shards [2] saved in 290.5s; N=5,632/102,400
+k=29 shards [10] saved in 290.5s; N=9,088/102,400
+k=29 shards [1] saved in 290.8s; N=12,544/102,400
+k=29 shards [4] saved in 290.8s; N=16,000/102,400
+k=29 shards [13] saved in 290.6s; N=19,456/102,400
+k=29 shards [9] saved in 290.7s; N=22,912/102,400
+k=29 shards [3] saved in 290.8s; N=26,368/102,400
+k=29 shards [5] saved in 290.9s; N=29,824/102,400
+k=29 shards [11] saved in 290.8s; N=33,280/102,400
+k=29 shards [7] saved in 291.1s; N=36,736/102,400
+k=29 shards [16] saved in 290.9s; N=40,192/102,400
+k=29 shards [14] saved in 290.9s; N=43,648/102,400
+k=29 shards [6] saved in 291.1s; N=47,104/102,400
+k=29 shards [15] saved in 290.9s; N=50,560/102,400
+k=29 shards [21] saved in 290.9s; N=54,016/102,400
+k=29 shards [17] saved in 291.0s; N=57,472/102,400
+k=29 shards [28] saved in 290.8s; N=60,928/102,400
+k=29 shards [8] saved in 291.2s; N=64,384/102,400
+k=29 shards [27] saved in 290.9s; N=67,840/102,400
+k=29 shards [20] saved in 291.1s; N=71,296/102,400
+k=29 shards [25] saved in 291.0s; N=74,752/102,400
+k=29 shards [22] saved in 291.1s; N=78,208/102,400
+k=29 shards [18] saved in 291.1s; N=81,664/102,400
+k=29 shards [19] saved in 291.1s; N=85,120/102,400
+k=29 shards [12] saved in 291.3s; N=88,576/102,400
+k=29 shards [23] saved in 291.1s; N=92,032/102,400
+k=29 shards [24] saved in 291.1s; N=95,488/102,400
+k=29 shards [26] saved in 291.1s; N=98,944/102,400
+k=29 shards [-1, 0] saved in 306.5s; N=102,400/102,400
+k=29 N=102400/102400 f=7 upper=0.0011252178205724051 pass=False
+Prepare using up to 30 workers, memory budget 192628942438
+ECAdd k30-00 ready
+ECAdd k30-03 ready
+ECAdd k30-04 ready
+ECAdd k30-01 ready
+ECAdd k30-02 ready
+ECAdd k30-08 ready
+ECAdd k30-05 ready
+ECAdd k30-06 ready
+ECAdd k30-07 ready
+ECAdd k30-14 ready
+ECAdd k30-16 ready
+ECAdd k30-15 ready
+ECAdd k30-09 ready
+ECAdd k30-18 ready
+ECAdd k30-26 ready
+ECAdd k30-17 ready
+ECAdd k30-22 ready
+ECAdd k30-19 ready
+ECAdd k30-21 ready
+ECAdd k30-11 ready
+ECAdd k30-29 ready
+ECAdd k30-20 ready
+ECAdd k30-12 ready
+ECAdd k30-27 ready
+ECAdd k30-23 ready
+ECAdd k30-25 ready
+ECAdd k30-13 ready
+ECAdd k30-24 ready
+ECAdd k30-28 ready
+ECAdd k30-10 ready
+ECAdd k30-30 ready
+ECAdd k30-31 ready
+k=30 frozen as ee06aaf792dd97a9b4d08ccb066ec333dcd3d35318b71356bfc5f4e6c9896e1b
+k=30: frozen N=102,400, delta=2.44894656421e-40, passing cutoff f<=2, SHA=4a4084cb98f5018ae0352f94254696d942aaa1ccfe737b0bdb3247533c3e7684
+k=30: running 30 groups on 30 workers, RAM budget 175.9 GiB
+k=30 shards [29] saved in 189.8s; N=2,176/102,400
+k=30 shards [9] saved in 291.2s; N=5,632/102,400
+k=30 shards [1] saved in 291.5s; N=9,088/102,400
+k=30 shards [2] saved in 291.6s; N=12,544/102,400
+k=30 shards [4] saved in 291.6s; N=16,000/102,400
+k=30 shards [6] saved in 291.6s; N=19,456/102,400
+k=30 shards [13] saved in 291.4s; N=22,912/102,400
+k=30 shards [3] saved in 291.7s; N=26,368/102,400
+k=30 shards [18] saved in 291.3s; N=29,824/102,400
+k=30 shards [7] saved in 291.6s; N=33,280/102,400
+k=30 shards [11] saved in 291.5s; N=36,736/102,400
+k=30 shards [17] saved in 291.5s; N=40,192/102,400
+k=30 shards [10] saved in 291.7s; N=43,648/102,400
+k=30 shards [12] saved in 291.6s; N=47,104/102,400
+k=30 shards [5] saved in 291.9s; N=50,560/102,400
+k=30 shards [23] saved in 291.5s; N=54,016/102,400
+k=30 shards [8] saved in 291.8s; N=57,472/102,400
+k=30 shards [14] saved in 291.7s; N=60,928/102,400
+k=30 shards [16] saved in 291.8s; N=64,384/102,400
+k=30 shards [21] saved in 291.6s; N=67,840/102,400
+k=30 shards [22] saved in 291.7s; N=71,296/102,400
+k=30 shards [19] saved in 291.8s; N=74,752/102,400
+k=30 shards [26] saved in 291.7s; N=78,208/102,400
+k=30 shards [27] saved in 291.7s; N=81,664/102,400
+k=30 shards [15] saved in 291.9s; N=85,120/102,400
+k=30 shards [25] saved in 291.8s; N=88,576/102,400
+k=30 shards [28] saved in 291.8s; N=92,032/102,400
+k=30 shards [24] saved in 291.8s; N=95,488/102,400
+k=30 shards [20] saved in 292.0s; N=98,944/102,400
+k=30 shards [-1, 0] saved in 307.3s; N=102,400/102,400
+k=30 N=102400/102400 f=0 upper=0.0008903040861310791 pass=True
+First passing k=30; searched 3 candidates in 17.2 min
