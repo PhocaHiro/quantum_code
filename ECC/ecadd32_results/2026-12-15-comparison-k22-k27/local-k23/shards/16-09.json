@@ -1,0 +1,15 @@
+{
+  "circuit_sha256": "1f52f07444dfa2397553ec270ec16040916039900a25be6701432e715a65a593",
+  "core": 16,
+  "data_sha256": "3a178e6add781d121f69bcf936087026441e4b06aa07671991636c5fb7d72f19",
+  "failures": 0,
+  "peak_worker_bytes": 1545682944,
+  "registration_sha256": "c7742db227a460ca7359793e5de01f77ca68b7b29e84cc2f80c1da3a322329ee",
+  "sample_range": [
+    31104,
+    34560
+  ],
+  "seconds": 7.330067041999428,
+  "seed": 9421088597365459961,
+  "shard": 9
+}

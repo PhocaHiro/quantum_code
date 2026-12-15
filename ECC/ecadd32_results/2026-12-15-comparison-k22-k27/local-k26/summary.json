@@ -1,0 +1,434 @@
+{
+  "delta": 1.6326310428087326e-40,
+  "elapsed_seconds": 1477.844813416974,
+  "failed_input_rows": 41,
+  "k": 26,
+  "main": {
+    "extrapolation": 0.0,
+    "f": 0,
+    "p": 0.0,
+    "upper": 0.0008942601732291011
+  },
+  "max_failed_cores_per_input": 1,
+  "n": 102400,
+  "outcome_matrix": {
+    "mask_bits": {
+      "phase": 2,
+      "point": 1,
+      "preserved": 8,
+      "scratch": 4
+    },
+    "path": "failure-masks.npy",
+    "sha256": "7bcaaf6668bed54c15c1d9d5fb412381827c859ecd9a4ffed85359fea82eb106",
+    "shape": [
+      102400,
+      32
+    ]
+  },
+  "peak_worker_bytes": 1675493376,
+  "per_core": [
+    {
+      "categories": {
+        "phase": 1,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 0,
+      "p": 9.765625e-06,
+      "sha256": "e6e64840706ddb7b06fe464c1bde36d071a185646879ebeeb3a591000c487d82"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 1,
+      "p": 9.765625e-06,
+      "sha256": "28c59e3b82701a8f5930128ef22ff9e92b1b7ee8f589f55eb8b455739ac0106d"
+    },
+    {
+      "categories": {
+        "phase": 4,
+        "point": 5,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 5,
+      "index": 2,
+      "p": 4.8828125e-05,
+      "sha256": "153d457fe7db72e7d98ad323f910a6c6e8a4df2743dacde8f52e698c461b415b"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 3,
+      "p": 9.765625e-06,
+      "sha256": "d4f289334d95a28a6d0839e03b05100bc5a1ade4d1cf18c5a17c11c06330e1f5"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 4,
+      "p": 9.765625e-06,
+      "sha256": "c94405e81ede40923251f81cd1fa21c203ea59d3569af68a5af0675fc7a37804"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 0,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 0,
+      "index": 5,
+      "p": 0.0,
+      "sha256": "8568e7fbf2c0f13e1c6e918aaf3a91a64b7fde68b7b0e4dd146716871471e389"
+    },
+    {
+      "categories": {
+        "phase": 2,
+        "point": 2,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 2,
+      "index": 6,
+      "p": 1.953125e-05,
+      "sha256": "6518143a4a3cdc0fed2e5dea41119550c2c9c96cc00bb0f7f97848e0347592d9"
+    },
+    {
+      "categories": {
+        "phase": 2,
+        "point": 5,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 5,
+      "index": 7,
+      "p": 4.8828125e-05,
+      "sha256": "eb48e50ead41c8be0067074347bcb12d72e8e2c28e7eac82224108fc2eb3faec"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 0,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 0,
+      "index": 8,
+      "p": 0.0,
+      "sha256": "793fd8d15ca5c01020e6cf4784e1480113c582cf07df90556ff2878b8604b3e8"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 2,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 2,
+      "index": 9,
+      "p": 1.953125e-05,
+      "sha256": "252aa70b4ace2879f6ec3ca090eaceb64ba2ddc129e0cb88f5190a5cebf24132"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 10,
+      "p": 9.765625e-06,
+      "sha256": "a02c1360fa989d789ffa4bea45cf62cdaf73b9942c7ebf77bd7e4c3e31de7187"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 11,
+      "p": 9.765625e-06,
+      "sha256": "55511be31efbbfdee18e719668e7a4230270622078ad68d15bc2f20fe2de2bfd"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 0,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 0,
+      "index": 12,
+      "p": 0.0,
+      "sha256": "0bb6a63703c211483090f39c90becd5527343b1cdf37bea47435b46c5c040d30"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 0,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 0,
+      "index": 13,
+      "p": 0.0,
+      "sha256": "df269870bf08364ad94fd719f1f64ca1ab8b6fa4f0e246905c5dc1e7631ddf99"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 14,
+      "p": 9.765625e-06,
+      "sha256": "814396b64601dba83d0ca68e2dba6367d6660e4172b7138431f3860aceff8afa"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 15,
+      "p": 9.765625e-06,
+      "sha256": "cdaf3900dda84d940092da0ec9a42111605c683ca52d1cd316975e894d39a420"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 2,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 2,
+      "index": 16,
+      "p": 1.953125e-05,
+      "sha256": "030296506e6649db2287b73a47aa1100000c1eb4601f06a00ed3c52d172e6c6a"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 0,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 0,
+      "index": 17,
+      "p": 0.0,
+      "sha256": "7665349aeabaf09bbba5dc38b786692e0812ef9abe62dddd39d0c46b93586293"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 18,
+      "p": 9.765625e-06,
+      "sha256": "9def14474e960962a5c88c11783541d6027902abeef8ef41727eaf2e8b7bf83c"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 0,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 0,
+      "index": 19,
+      "p": 0.0,
+      "sha256": "1402464faf94521da0b320fe6eb85fc502f0d704b90082aaef3899feddce3c71"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 0,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 0,
+      "index": 20,
+      "p": 0.0,
+      "sha256": "bb2a85368e4a206c4f1486b4174c12068a1af45a7c9f05dca4c47a1b2fafc6d9"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 2,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 2,
+      "index": 21,
+      "p": 1.953125e-05,
+      "sha256": "22c8259b0b5011efd742d6fbbabe879d10ccbf12f70718642416d069bdcf2902"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 0,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 0,
+      "index": 22,
+      "p": 0.0,
+      "sha256": "b09e8410d7b0c3a8cc0f19625a3fb36aa560cebe032abc3b06185b48a46ab192"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 23,
+      "p": 9.765625e-06,
+      "sha256": "1955b1ba1152eb6af1ddd0c12c3853d58aedd9dcbdafeb0df3bb306d6517316e"
+    },
+    {
+      "categories": {
+        "phase": 2,
+        "point": 2,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 2,
+      "index": 24,
+      "p": 1.953125e-05,
+      "sha256": "ae78276fbaac692cff6eed8daa1d35eb27433bd1c06787b5f365d9260c9d8aab"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 25,
+      "p": 9.765625e-06,
+      "sha256": "7c43ddfe4d95978e3e38de608892f5f9709939030e80bbc62b1900247947d65a"
+    },
+    {
+      "categories": {
+        "phase": 2,
+        "point": 2,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 2,
+      "index": 26,
+      "p": 1.953125e-05,
+      "sha256": "4b7abb4384fe68f5e2cfa4203f739da8d17aea70dab1363863b824e76aeb87c5"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 2,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 2,
+      "index": 27,
+      "p": 1.953125e-05,
+      "sha256": "034bf44317e2313d48ebd0726132a8f75fe376cb2e6def268890e3b6a414d6c5"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 1,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 1,
+      "index": 28,
+      "p": 9.765625e-06,
+      "sha256": "7d185736c482ba24c72cbeeb28d816eee1a564478905f259f6f8e91733760cfe"
+    },
+    {
+      "categories": {
+        "phase": 0,
+        "point": 0,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 0,
+      "index": 29,
+      "p": 0.0,
+      "sha256": "29a7fb93e6a8eaf19706e14b098e3f7f016be56f7374ca179256a396611799c4"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 3,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 3,
+      "index": 30,
+      "p": 2.9296875e-05,
+      "sha256": "784dce2c53d7894364efc1aa0b1530577847ea52a238c9323bead0a94954d8f6"
+    },
+    {
+      "categories": {
+        "phase": 1,
+        "point": 2,
+        "preserved": 0,
+        "scratch": 0
+      },
+      "f": 2,
+      "index": 31,
+      "p": 1.953125e-05,
+      "sha256": "2f2353edecdcda2dc6641b2f2bc09dccdea92465f14cadf8d10c1484675aadc4"
+    }
+  ],
+  "registration_sha256": "bb944974a0af162819c29d3d7164f95aca6af55818de3972a57ec539304a6138",
+  "secondary": {
+    "extrapolation": 0.000400390625,
+    "f": 41,
+    "p": 1.251220703125e-05,
+    "upper": 0.0009610417333473005
+  },
+  "source_circuit_sha256": "7c7e656ed845ba66c00eef7ba1c1667a43695182dc7068685da74d7cb02d6526",
+  "source_registration_sha256": "d57201acabf85a90b247f99d0917fed720123fe44707d3712866eaa5bc10422d",
+  "summed_shard_seconds": 6999.767474145687,
+  "total_core_executions": 3276800,
+  "whole": {
+    "f": 24,
+    "k": 26,
+    "n": 102400,
+    "p_hat": 0.000234375,
+    "p_upper": 0.0015329206772021877
+  },
+  "workers": 30
+}

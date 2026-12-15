@@ -1,0 +1,47 @@
+{
+  "arithmetic": [
+    "confirmed Montgomery widths and reduction",
+    "finite f2 is the inverse-point flag"
+  ],
+  "bits": 256,
+  "dependencies": {
+    "kickmix_sha256": "1d21c001447b5c7a069f886ecbbbdd1cb1587e4b85bb83bcf2526034273abe54",
+    "native_sha256": "45f0ce76ed047f34625e6475f5b3be17a43a047d9284bea8cdacf0d217cdb38a",
+    "packages": {
+      "kickmix": "0.1.dev0",
+      "numpy": "2.5.4",
+      "qualtran": "0.8.0.dev0"
+    },
+    "source_commits": {
+      "kickmix": "638777fac4379bc62e2a1e4a52cf1a1753895d48",
+      "numpy": null,
+      "qualtran": "638777fac4379bc62e2a1e4a52cf1a1753895d48"
+    }
+  },
+  "experiment": "ecadd32-gkz",
+  "hash_root": 1,
+  "initial_point": null,
+  "q": [
+    45865120296645367137885854205316306379812451618043088792313884933869869707389,
+    62804381246431131571569728868902575924335477161744146947337840134781700881232
+  ],
+  "qrom": "exact XOR lookup twice",
+  "scalar_range": [
+    0,
+    115792089237316195423570985008687907853269984665640564039457584007913129639936
+  ],
+  "schema": 1,
+  "sources": {
+    "common/curve.py": "b35ff9ac3d081a47ea742a10173fa0540331e1578bffa8eddfc0c31a74975d57",
+    "common/planner.py": "14dabb9c5daea62026e958e29a883557119000bcdea90306d373aa8a1aa826b4",
+    "ecadd32.py": "58604667a2b2e512e48479aadc01efb37ef2bef9ffd7c55d70d46e3c1644a4ce",
+    "ecadd32_bloqs.py": "03cc2b286716cce210f840de295335ae238aa01e20615fea265be443aae1d58d",
+    "ecadd32_circuit.py": "9cfc056cc146b92bbfbd36c495211ffdfd204ceeaa19d057c6ab028f384ac553",
+    "native/semantic_native.cpp": "6846e08387946e0dd0fe584ad4835d2ba922bd41cd53962157245b0ca486fd9b",
+    "semantic_ecadd.py": "3faab8ab3ae5a084a957c79919a43aa2cdc54580407cc2e11dcbe632bde9c6c3"
+  },
+  "stages": 32,
+  "test_key": 948162866627144912490354286316610826731601044941464364905972723132146980868,
+  "test_key_label": "ECC ECAdd32 fixed test key v1",
+  "window": 16
+}

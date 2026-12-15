@@ -1,0 +1,395 @@
+{
+  "circuit_id": "2b74c9ebcd8361fee2ce7a967e42db4a8d236d01606bae90fe170eedda942552",
+  "environment": {
+    "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "cpu": "arm",
+    "kickmix_sha256": "1d21c001447b5c7a069f886ecbbbdd1cb1587e4b85bb83bcf2526034273abe54",
+    "logical_cpus": 30,
+    "packages": {
+      "kickmix": "0.1.dev0",
+      "numpy": "2.5.4",
+      "qualtran": "0.8.0.dev0"
+    },
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "python": "3.14.11",
+    "source_commits": {
+      "kickmix": "638777fac4379bc62e2a1e4a52cf1a1753895d48",
+      "numpy": null,
+      "qualtran": "638777fac4379bc62e2a1e4a52cf1a1753895d48"
+    }
+  },
+  "group": [
+    27
+  ],
+  "group_seconds": 286.349861708004,
+  "k": 23,
+  "registration_sha256": "47862acffbfa80d8b3dc0ee51bf638aa8c5bc5cbb69d8f7d231fbc9c57c9ebea",
+  "result": {
+    "any_intermediate_fail": 6,
+    "counts": {
+      "fail": 6,
+      "phase_fail": 4,
+      "point_fail": 6,
+      "scalar_fail": 0,
+      "scratch_fail": 0
+    },
+    "diagnostics": {},
+    "examples": [
+      {
+        "a": 112779722133903183187977774522285279280142908095405990076679069516626527465451,
+        "actual_point_montgomery": [
+          47595403221765700165993738426349750659364324486714620355733595961740128813189,
+          102387433362088824625897130890460950854506757499459890486792558196420976095746
+        ],
+        "b": 109220880624377291209803115071087631488302231079028210792550708707424010593772,
+        "expected_point": [
+          81813513550599992431671743090176119159005747566982860037651639455781776761025,
+          67584386239191544346129661189190842224429281202492933897679080679142957134578
+        ],
+        "failures": [
+          "point_fail",
+          "phase_fail"
+        ],
+        "first_bad_stage": 24,
+        "label": null,
+        "sample_id": 93673
+      },
+      {
+        "a": 19411423258235159194890669910573533136115083610573464181030049091385705163158,
+        "actual_point_montgomery": [
+          47294258227732422041116700097612624596367790140818239584795991327478154267849,
+          115379435751326374248246972786885801699115735017283219101116716806892009844044
+        ],
+        "b": 76474555686634934878940514001295746870963537169969301993742258740504746813125,
+        "expected_point": [
+          10253967494362017142094776567086975003815708837533245312323229407679005789144,
+          14323533547657308834860465754409132816593775781425023371127919790993268967830
+        ],
+        "failures": [
+          "point_fail"
+        ],
+        "first_bad_stage": 13,
+        "label": null,
+        "sample_id": 94797
+      },
+      {
+        "a": 108458668274861101014129549682972385410576889307514465091061761958632939968845,
+        "actual_point_montgomery": [
+          56019504835429978865879475755869515811558116740499840623832355574773288979009,
+          61523245007442382375780894620195420857623280489301462718484260649333526941250
+        ],
+        "b": 58365667767095041514981927695714768768078856057729894317979252800376273990806,
+        "expected_point": [
+          95975924810976753883589990326148223531875919200578000224955051714027389212340,
+          110710528886332111612452988334680359374333081907602227067381880820928900131891
+        ],
+        "failures": [
+          "point_fail",
+          "phase_fail"
+        ],
+        "first_bad_stage": 10,
+        "label": null,
+        "sample_id": 94999
+      },
+      {
+        "a": 91384247961918020638217426401354071874841652197982488935659852209263690963580,
+        "actual_point_montgomery": [
+          4291931298199597000979566567775136161983420455727051441968965902836538336597,
+          46107757953505004229807408488495584050934140678236422564485580076696496305933
+        ],
+        "b": 23526539424172385603542594694901089745238413195120422130026332883279678412559,
+        "expected_point": [
+          83332537981469783378171224628470636104187322027439151979853819976266047829657,
+          99330497577368356982589421205655709681309827380532404929529565105727266501397
+        ],
+        "failures": [
+          "point_fail",
+          "phase_fail"
+        ],
+        "first_bad_stage": 5,
+        "label": null,
+        "sample_id": 95329
+      },
+      {
+        "a": 93452202623847919477997565232384744745027290101597716919903033209540196059356,
+        "actual_point_montgomery": [
+          8620644441350181342309098989746947968971885622238789172515763680087010282517,
+          114814234823069806748993879264067177042680290582009807223823269238801783823922
+        ],
+        "b": 39421088222946427737433920118210885179689861549910285071345780737596332791156,
+        "expected_point": [
+          14241294598496762178250784030322411289181594183949427748893702064768578397248,
+          45048970905483364691219798728208187274290526225387955040730812246009018130454
+        ],
+        "failures": [
+          "point_fail",
+          "phase_fail"
+        ],
+        "first_bad_stage": 0,
+        "label": null,
+        "sample_id": 96096
+      },
+      {
+        "a": 15735597905297650335651187106482700059558159893274795062518971823227120967601,
+        "actual_point_montgomery": [
+          57838153419926442616647077634380995369839555327397993345835270545845592833652,
+          94714837056698335054684645701351283503323865707923861631546898376450627647228
+        ],
+        "b": 111846522158583344659982190988563503739658117390798787195523087483784204405875,
+        "expected_point": [
+          110877863978462375332885220286079505184834239713567409772102842200775952422012,
+          40932637306473514168485543189250550462175121231267357372604949076962437237647
+        ],
+        "failures": [
+          "point_fail"
+        ],
+        "first_bad_stage": 18,
+        "label": null,
+        "sample_id": 96290
+      }
+    ],
+    "n": 3456,
+    "overlapping": {
+      "point_fail": 2,
+      "point_fail+phase_fail": 4
+    },
+    "stage_checks": [
+      {
+        "fail": 1,
+        "phase_fail": 1,
+        "point_fail": 1,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 1,
+        "phase_fail": 1,
+        "point_fail": 1,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 1,
+        "phase_fail": 1,
+        "point_fail": 1,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 1,
+        "phase_fail": 1,
+        "point_fail": 1,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 1,
+        "phase_fail": 1,
+        "point_fail": 1,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 2,
+        "phase_fail": 2,
+        "point_fail": 2,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 2,
+        "phase_fail": 2,
+        "point_fail": 2,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 2,
+        "phase_fail": 2,
+        "point_fail": 2,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 2,
+        "phase_fail": 2,
+        "point_fail": 2,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 2,
+        "phase_fail": 2,
+        "point_fail": 2,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 3,
+        "phase_fail": 3,
+        "point_fail": 3,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 3,
+        "phase_fail": 3,
+        "point_fail": 3,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 3,
+        "phase_fail": 3,
+        "point_fail": 3,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 4,
+        "phase_fail": 3,
+        "point_fail": 4,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 4,
+        "phase_fail": 3,
+        "point_fail": 4,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 4,
+        "phase_fail": 3,
+        "point_fail": 4,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 4,
+        "phase_fail": 3,
+        "point_fail": 4,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 4,
+        "phase_fail": 3,
+        "point_fail": 4,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 5,
+        "phase_fail": 3,
+        "point_fail": 5,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 5,
+        "phase_fail": 3,
+        "point_fail": 5,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 5,
+        "phase_fail": 3,
+        "point_fail": 5,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 5,
+        "phase_fail": 3,
+        "point_fail": 5,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 5,
+        "phase_fail": 3,
+        "point_fail": 5,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 5,
+        "phase_fail": 3,
+        "point_fail": 5,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 6,
+        "phase_fail": 4,
+        "point_fail": 6,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 6,
+        "phase_fail": 4,
+        "point_fail": 6,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 6,
+        "phase_fail": 4,
+        "point_fail": 6,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 6,
+        "phase_fail": 4,
+        "point_fail": 6,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 6,
+        "phase_fail": 4,
+        "point_fail": 6,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 6,
+        "phase_fail": 4,
+        "point_fail": 6,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 6,
+        "phase_fail": 4,
+        "point_fail": 6,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      },
+      {
+        "fail": 6,
+        "phase_fail": 4,
+        "point_fail": 6,
+        "scalar_fail": 0,
+        "scratch_fail": 0
+      }
+    ]
+  },
+  "sample_range": [
+    93312,
+    96768
+  ],
+  "seeds": {
+    "input": 13871094633638569011,
+    "input_sha256": "08c82b3bd63f4ce4a4a3b5f80173e688aeb937254a964979d6dd01e0121428a9",
+    "measurement": 1529451469944194944
+  },
+  "shard_id": 27,
+  "stage": "confirm",
+  "worker_peak_bytes": 2061156352
+}

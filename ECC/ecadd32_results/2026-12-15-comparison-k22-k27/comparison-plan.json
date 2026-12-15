@@ -1,0 +1,144 @@
+{
+  "comparison": "Two contrasts per k: 32 times each local estimator minus 32-stage rate. Project simultaneous marginal intervals, without between-method independence.",
+  "comparison_family_alpha": 0.05,
+  "comparisons": 12,
+  "correctness": "Six k values times whole circuit, random-core local estimator, and shared-input mean local estimator.",
+  "correctness_family_alpha": 2.938735877055719e-39,
+  "correctness_upper_bounds": 18,
+  "fixed_n": true,
+  "historical_registration_sha256": "d57201acabf85a90b247f99d0917fed720123fe44707d3712866eaa5bc10422d",
+  "historical_summary_sha256": "ae2d41a4807878407e3fefc76bb85912d11c5e18be371d36b51fd4a8f592a60c",
+  "k_values": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "n": 102400,
+  "ranges": [
+    [
+      0,
+      3456
+    ],
+    [
+      3456,
+      6912
+    ],
+    [
+      6912,
+      10368
+    ],
+    [
+      10368,
+      13824
+    ],
+    [
+      13824,
+      17280
+    ],
+    [
+      17280,
+      20736
+    ],
+    [
+      20736,
+      24192
+    ],
+    [
+      24192,
+      27648
+    ],
+    [
+      27648,
+      31104
+    ],
+    [
+      31104,
+      34560
+    ],
+    [
+      34560,
+      38016
+    ],
+    [
+      38016,
+      41472
+    ],
+    [
+      41472,
+      44928
+    ],
+    [
+      44928,
+      48384
+    ],
+    [
+      48384,
+      51840
+    ],
+    [
+      51840,
+      55296
+    ],
+    [
+      55296,
+      58752
+    ],
+    [
+      58752,
+      62208
+    ],
+    [
+      62208,
+      65664
+    ],
+    [
+      65664,
+      69120
+    ],
+    [
+      69120,
+      72576
+    ],
+    [
+      72576,
+      76032
+    ],
+    [
+      76032,
+      79488
+    ],
+    [
+      79488,
+      82944
+    ],
+    [
+      82944,
+      86400
+    ],
+    [
+      86400,
+      89856
+    ],
+    [
+      89856,
+      93312
+    ],
+    [
+      93312,
+      96768
+    ],
+    [
+      96768,
+      100224
+    ],
+    [
+      100224,
+      102400
+    ]
+  ],
+  "shared_inputs": "One set per k, shared by all 32 cores. Reuse the same-k whole G scalar in each row. Whole k23 reuses the complete k22 G/Q cohort.",
+  "whole23_anchor_k": 22
+}

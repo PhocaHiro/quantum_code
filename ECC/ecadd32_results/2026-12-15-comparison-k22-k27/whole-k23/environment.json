@@ -1,0 +1,19 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "cpu": "arm",
+  "kickmix_sha256": "1d21c001447b5c7a069f886ecbbbdd1cb1587e4b85bb83bcf2526034273abe54",
+  "logical_cpus": 30,
+  "native_sha256": "45f0ce76ed047f34625e6475f5b3be17a43a047d9284bea8cdacf0d217cdb38a",
+  "packages": {
+    "kickmix": "0.1.dev0",
+    "numpy": "2.5.4",
+    "qualtran": "0.8.0.dev0"
+  },
+  "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+  "python": "3.14.11",
+  "source_commits": {
+    "kickmix": "638777fac4379bc62e2a1e4a52cf1a1753895d48",
+    "numpy": null,
+    "qualtran": "638777fac4379bc62e2a1e4a52cf1a1753895d48"
+  }
+}

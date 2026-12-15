@@ -1,0 +1,498 @@
+{
+  "audit": {
+    "kickmix_measurement_seeds_unique": 5760,
+    "local_outcome_count": 19660800,
+    "original_k22_k23_match": true,
+    "shards": 5760,
+    "simultaneous_upper_bounds_verified": 18
+  },
+  "comparison_plan": {
+    "comparison": "Two contrasts per k: 32 times each local estimator minus 32-stage rate. Project simultaneous marginal intervals, without between-method independence.",
+    "comparison_family_alpha": 0.05,
+    "comparisons": 12,
+    "correctness": "Six k values times whole circuit, random-core local estimator, and shared-input mean local estimator.",
+    "correctness_family_alpha": 2.938735877055719e-39,
+    "correctness_upper_bounds": 18,
+    "fixed_n": true,
+    "historical_registration_sha256": "d57201acabf85a90b247f99d0917fed720123fe44707d3712866eaa5bc10422d",
+    "historical_summary_sha256": "ae2d41a4807878407e3fefc76bb85912d11c5e18be371d36b51fd4a8f592a60c",
+    "k_values": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "n": 102400,
+    "ranges": [
+      [
+        0,
+        3456
+      ],
+      [
+        3456,
+        6912
+      ],
+      [
+        6912,
+        10368
+      ],
+      [
+        10368,
+        13824
+      ],
+      [
+        13824,
+        17280
+      ],
+      [
+        17280,
+        20736
+      ],
+      [
+        20736,
+        24192
+      ],
+      [
+        24192,
+        27648
+      ],
+      [
+        27648,
+        31104
+      ],
+      [
+        31104,
+        34560
+      ],
+      [
+        34560,
+        38016
+      ],
+      [
+        38016,
+        41472
+      ],
+      [
+        41472,
+        44928
+      ],
+      [
+        44928,
+        48384
+      ],
+      [
+        48384,
+        51840
+      ],
+      [
+        51840,
+        55296
+      ],
+      [
+        55296,
+        58752
+      ],
+      [
+        58752,
+        62208
+      ],
+      [
+        62208,
+        65664
+      ],
+      [
+        65664,
+        69120
+      ],
+      [
+        69120,
+        72576
+      ],
+      [
+        72576,
+        76032
+      ],
+      [
+        76032,
+        79488
+      ],
+      [
+        79488,
+        82944
+      ],
+      [
+        82944,
+        86400
+      ],
+      [
+        86400,
+        89856
+      ],
+      [
+        89856,
+        93312
+      ],
+      [
+        93312,
+        96768
+      ],
+      [
+        96768,
+        100224
+      ],
+      [
+        100224,
+        102400
+      ]
+    ],
+    "shared_inputs": "One set per k, shared by all 32 cores. Reuse the same-k whole G scalar in each row. Whole k23 reuses the complete k22 G/Q cohort.",
+    "whole23_anchor_k": 22
+  },
+  "contrast_alpha": 0.004166666666666667,
+  "correctness_per_upper_alpha": 1.6326310428087326e-40,
+  "interval_component_tail": 0.0010416666666666667,
+  "legacy_k23_pilot_reference": {
+    "f": 0,
+    "interval": [
+      0.0,
+      0.0008378974596629917
+    ],
+    "k": 23,
+    "n": 8192,
+    "source_sha256": "99e15ea557af680b3867ec61728392dd4de332779dc6876f8d0caa640c90aacb",
+    "stage": "pilot"
+  },
+  "legacy_source_sha256": "f8c3cfe735b2346cff8ceed00ffde74ebc9cfe77aa4fde82790e953847ea7b7e",
+  "results": [
+    {
+      "k": 22,
+      "legacy_one_addition": {
+        "f": 36,
+        "interval": [
+          0.0001983445714117682,
+          0.0005719407737632046
+        ],
+        "n": 102400
+      },
+      "main": {
+        "comparison_component_interval": [
+          8.779251438717495e-05,
+          0.0003706698673466371
+        ],
+        "difference": 0.0008203125000000007,
+        "difference_interval": [
+          -0.0033648796665080825,
+          0.007111450880978233
+        ],
+        "extrapolation": 0.00625,
+        "f": 20,
+        "p": 0.0001953125,
+        "significant": false,
+        "upper": 0.0014597798978467941
+      },
+      "n": 102400,
+      "secondary": {
+        "comparison_component_interval": [
+          5.620020799612657e-05,
+          0.00035891419859143285
+        ],
+        "difference": -0.00020507812499999997,
+        "difference_interval": [
+          -0.0043758334710216305,
+          0.006735269480811696
+        ],
+        "extrapolation": 0.005224609375,
+        "f": 535,
+        "p": 0.00016326904296875,
+        "significant": false,
+        "upper": 0.0014090406001574308
+      },
+      "whole": {
+        "comparison_component_interval": [
+          0.004749984874114155,
+          0.006174240126897681
+        ],
+        "f": 556,
+        "k": 22,
+        "n": 102400,
+        "p_hat": 0.0054296875,
+        "p_upper": 0.009045589298943262,
+        "simultaneous_upper": 0.009076398643646578
+      }
+    },
+    {
+      "k": 23,
+      "main": {
+        "comparison_component_interval": [
+          4.232070153431522e-06,
+          0.0001439348173654976
+        ],
+        "difference": -0.001376953125,
+        "difference_interval": [
+          -0.0030220788045824637,
+          0.0024440338851529414
+        ],
+        "extrapolation": 0.00125,
+        "f": 4,
+        "p": 3.90625e-05,
+        "significant": false,
+        "upper": 0.001046059964623508
+      },
+      "n": 102400,
+      "secondary": {
+        "comparison_component_interval": [
+          1.750218601803688e-05,
+          0.00024065995319830008
+        ],
+        "difference": 9.765625000000009e-05,
+        "difference_interval": [
+          -0.002597435096915092,
+          0.005539238231802621
+        ],
+        "extrapolation": 0.002724609375,
+        "f": 279,
+        "p": 8.514404296875e-05,
+        "significant": false,
+        "upper": 0.001204784113137739
+      },
+      "whole": {
+        "comparison_component_interval": [
+          0.002161880270542982,
+          0.0031575050494922724
+        ],
+        "f": 269,
+        "k": 23,
+        "n": 102400,
+        "p_hat": 0.002626953125,
+        "p_upper": 0.0053628812371308825,
+        "simultaneous_upper": 0.0053628812371308825
+      }
+    },
+    {
+      "k": 24,
+      "legacy_one_addition": {
+        "f": 3,
+        "interval": [
+          1.8874666430912512e-06,
+          0.00012704918820810403
+        ],
+        "n": 102400
+      },
+      "main": {
+        "comparison_component_interval": [
+          1.8874666430912512e-06,
+          0.00012704918820810403
+        ],
+        "difference": -0.000458984375,
+        "difference_interval": [
+          -0.0017339404147430181,
+          0.0030009911958567776
+        ],
+        "extrapolation": 0.0009375,
+        "f": 3,
+        "p": 2.9296875e-05,
+        "significant": false,
+        "upper": 0.0010129510353993657
+      },
+      "n": 102400,
+      "secondary": {
+        "comparison_component_interval": [
+          2.8960895618324045e-06,
+          0.0001627173594967693
+        ],
+        "difference": -0.0001269531249999999,
+        "difference_interval": [
+          -0.0017016644813433012,
+          0.004142372677094066
+        ],
+        "extrapolation": 0.00126953125,
+        "f": 130,
+        "p": 3.96728515625e-05,
+        "significant": false,
+        "upper": 0.001064308195946052
+      },
+      "whole": {
+        "comparison_component_interval": [
+          0.0010645828268025515,
+          0.0017943393473219382
+        ],
+        "f": 143,
+        "k": 24,
+        "n": 102400,
+        "p_hat": 0.001396484375,
+        "p_upper": 0.0035513914050944364,
+        "simultaneous_upper": 0.0035718370981561564
+      }
+    },
+    {
+      "k": 25,
+      "legacy_one_addition": {
+        "f": 2,
+        "interval": [
+          4.526668847537607e-07,
+          0.0001091758988714641
+        ],
+        "n": 102400
+      },
+      "main": {
+        "comparison_component_interval": [
+          0.0,
+          6.705764689155136e-05
+        ],
+        "difference": -0.00068359375,
+        "difference_interval": [
+          -0.000974284187353504,
+          0.001686416335707265
+        ],
+        "extrapolation": 0.0,
+        "f": 0,
+        "p": 0.0,
+        "significant": false,
+        "upper": 0.0008942601732291011
+      },
+      "n": 102400,
+      "secondary": {
+        "comparison_component_interval": [
+          1.1440431169074117e-07,
+          0.00011633483771241766
+        ],
+        "difference": -0.0001464843749999999,
+        "difference_interval": [
+          -0.0009706232493794003,
+          0.0032632864419749868
+        ],
+        "extrapolation": 0.000537109375,
+        "f": 55,
+        "p": 1.678466796875e-05,
+        "significant": false,
+        "upper": 0.0009792330308249161
+      },
+      "whole": {
+        "comparison_component_interval": [
+          0.0004594283648223785,
+          0.000974284187353504
+        ],
+        "f": 70,
+        "k": 25,
+        "n": 102400,
+        "p_hat": 0.00068359375,
+        "p_upper": 0.0023948283936525787,
+        "simultaneous_upper": 0.002412228748286056
+      }
+    },
+    {
+      "k": 26,
+      "legacy_one_addition": {
+        "f": 1,
+        "interval": [
+          1.0177827802770878e-08,
+          8.972453273150124e-05
+        ],
+        "n": 102400
+      },
+      "main": {
+        "comparison_component_interval": [
+          0.0,
+          6.705764689155136e-05
+        ],
+        "difference": -0.000234375,
+        "difference_interval": [
+          -0.0004222598795028331,
+          0.0020317395820753105
+        ],
+        "extrapolation": 0.0,
+        "f": 0,
+        "p": 0.0,
+        "significant": false,
+        "upper": 0.0008942601732291011
+      },
+      "n": 102400,
+      "secondary": {
+        "comparison_component_interval": [
+          2.1685453654995968e-08,
+          0.00010634343621044237
+        ],
+        "difference": 0.00016601562499999998,
+        "difference_interval": [
+          -0.00042156594498587324,
+          0.003288884840279823
+        ],
+        "extrapolation": 0.000400390625,
+        "f": 41,
+        "p": 1.251220703125e-05,
+        "significant": false,
+        "upper": 0.0009610417333473005
+      },
+      "whole": {
+        "comparison_component_interval": [
+          0.00011410511845433291,
+          0.0004222598795028331
+        ],
+        "f": 24,
+        "k": 26,
+        "n": 102400,
+        "p_hat": 0.000234375,
+        "p_upper": 0.0015329206772021877,
+        "simultaneous_upper": 0.001547632771447047
+      }
+    },
+    {
+      "k": 27,
+      "legacy_one_addition": {
+        "f": 2,
+        "interval": [
+          4.526668847537607e-07,
+          0.0001091758988714641
+        ],
+        "n": 102400
+      },
+      "main": {
+        "comparison_component_interval": [
+          0.0,
+          6.705764689155136e-05
+        ],
+        "difference": -0.000185546875,
+        "difference_interval": [
+          -0.00035758968490326275,
+          0.0020644387112939712
+        ],
+        "extrapolation": 0.0,
+        "f": 0,
+        "p": 0.0,
+        "significant": false,
+        "upper": 0.0008942601732291011
+      },
+      "n": 102400,
+      "secondary": {
+        "comparison_component_interval": [
+          4.6452841573341175e-12,
+          8.686430503228281e-05
+        ],
+        "difference": -1.953124999999999e-05,
+        "difference_interval": [
+          -0.0003575895362541697,
+          0.0026982517717973778
+        ],
+        "extrapolation": 0.000166015625,
+        "f": 17,
+        "p": 5.18798828125e-06,
+        "significant": false,
+        "upper": 0.0009263228230915281
+      },
+      "whole": {
+        "comparison_component_interval": [
+          8.140598923567222e-05,
+          0.00035758968490326275
+        ],
+        "f": 19,
+        "k": 27,
+        "n": 102400,
+        "p_hat": 0.000185546875,
+        "p_upper": 0.0014228722765713892,
+        "simultaneous_upper": 0.001437209439014632
+      }
+    }
+  ]
+}
